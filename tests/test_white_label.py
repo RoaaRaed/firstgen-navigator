@@ -116,3 +116,13 @@ def test_an_institution_name_with_a_comma_still_makes_a_valid_table(root):
     ni.create("odd", "College of Arts, Letters and Science", root, now=T0)
     ctx = load_context("odd", root=str(root))
     assert ctx.programs[0].institution == "College of Arts, Letters and Science"
+
+
+def test_the_uic_entry_point_chooses_uic_and_runs_the_normal_app():
+    from pathlib import Path
+
+    src = (Path(__file__).resolve().parent.parent / "app" / "main_uic.py").read_text(encoding="utf-8")
+    assert 'INSTITUTION = "uic"' in src
+    assert 'os.environ.setdefault("INSTITUTION", INSTITUTION)' in src
+    assert 'with_name("main.py")' in src
+    assert (Path(__file__).resolve().parent.parent / "institutions" / "uic" / "config.yaml").exists()
