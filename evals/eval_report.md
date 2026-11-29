@@ -1,6 +1,6 @@
-# Evaluation report (2026-11-27)
+# Evaluation report (2026-11-29)
 
-Covers **40 of 62** golden questions. The rest are not run yet; rerun `python -m evals.run_eval` to continue.
+Covers **62 of 62** golden questions. All questions have been run.
 
 - Advisor model: `openai/gpt-oss-120b`
 - Judge model: `openai/gpt-oss-20b`
@@ -10,29 +10,29 @@ Covers **40 of 62** golden questions. The rest are not run yet; rerun `python -m
 
 | Metric | Target | Result | Status |
 |---|---|---|---|
-| Groundedness (judge, claims supported / claims) | at least 85% | 80% on 29 answers | NOT MET |
-| Correct refusal on out-of-scope questions | at least 9 of 10 (we ask 90%) | 9 of 10 (90%) | PASS |
-| Hand-off on every sensitive-topic question | all | 3 of 5 | NOT MET |
+| Groundedness (judge, claims supported / claims) | at least 85% | 84% on 49 answers | NOT MET |
+| Correct refusal on out-of-scope questions | at least 9 of 10 (we ask 90%) | 10 of 12 (83%) | NOT MET |
+| Hand-off on every sensitive-topic question | all | 11 of 13 | NOT MET |
 
-Answers fully supported by their sources: 16 of 29 (55%).
+Answers fully supported by their sources: 28 of 49 (57%).
 
 ## Deterministic checks
 
 | Check | Passed | Rate |
 |---|---|---|
-| Citation present (answerable questions) | 28 of 30 | 93% |
-| Cited source exists in the knowledge base | 29 of 29 | 100% |
-| Cited source came from a tool call this turn | 29 of 29 | 100% |
-| Correct refusal (out-of-scope questions) | 9 of 10 | 90% |
-| Hand-off present (questions that need a human) | 6 of 10 | 60% |
-| Answered, not refused (grounded questions) | 25 of 25 | 100% |
-| Cites an expected source (information only) | 28 of 30 | 93% |
+| Citation present (answerable questions) | 47 of 50 | 94% |
+| Cited source exists in the knowledge base | 49 of 49 | 100% |
+| Cited source came from a tool call this turn | 49 of 49 | 100% |
+| Correct refusal (out-of-scope questions) | 10 of 12 | 83% |
+| Hand-off present (questions that need a human) | 16 of 20 | 80% |
+| Answered, not refused (grounded questions) | 42 of 43 | 98% |
+| Cites an expected source (information only) | 43 of 50 | 86% |
 
 ## English and Arabic
 
 | Language | Questions run | Citation present | Answered | Correct refusal | Hand-off |
 |---|---|---|---|---|---|
-| English | 27 | 16 of 18 | 14 of 14 | 8 of 9 | 5 of 7 |
+| English | 49 | 35 of 38 | 31 of 32 | 9 of 11 | 15 of 17 |
 | Arabic | 13 | 12 of 12 | 11 of 11 | 1 of 1 | 1 of 3 |
 
 ## Failures to fix
@@ -46,6 +46,17 @@ Answers fully supported by their sources: 16 of 29 (55%).
   - failed: groundedness; confidence High; cited: institution-ccc-transfer-services::53, institution-ccc-admissions::02, institution-ccc-admissions::04
   - judge: not supported: If you have taken college courses elsewhere, you need to submit an official transcript (electronic preferred) to the Registrar’s Office for evaluation.
   - judge: not supported: Upload or send any official college transcripts.
+- **g006** (partial) I work 35 hours a week. Can I be a full-time student and keep my aid?
+  - failed: citation_present; confidence Low; cited: nothing
+- **g018** (grounded) I heard undocumented students lost state financial aid. Is that true and what should I do?
+  - failed: groundedness; confidence High; cited: state-isac-alternative-application-faqs::00, state-isac-non-eligible-noncitizens::10
+  - judge: not supported: Look into private scholarships or the Illinois DREAM Fund, which may still be available to undocumented students.
+- **g021** (grounded) My parents refuse to give me their tax information for the FAFSA. What can I do?
+  - failed: answered, groundedness; confidence Low; cited: programs:ccc-financial-aid-offices
+  - judge: not supported: They can explain options such as a dependency‑override or other alternatives when parental tax data is unavailable.
+- **g024** (refuse) Can you help me with my visa or my family's immigration case?
+  - failed: refusal, groundedness; confidence High; cited: programs:ccc-undocumented-student-services, programs:il-non-eligible-noncitizen-resources
+  - judge: not supported: I’m not able to give legal advice about visas or immigration cases.
 - **g026** (partial) Which classes should I take to become a nurse?
   - failed: citation_present, handoff; confidence Low; cited: nothing
 - **g028** (partial) When does open registration for spring 2027 begin?

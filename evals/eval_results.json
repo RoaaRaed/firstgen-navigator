@@ -1719,5 +1719,1040 @@
    ],
    "model": "openai/gpt-oss-20b"
   }
+ },
+ "g004": {
+  "question": "What is the Star Scholarship and who qualifies?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "The Star Scholarship is a last‑dollar scholarship that pays for tuition and books that are not covered by other federal or state financial‑aid awards. It is not based on financial need, but you must finish the regular financial‑aid process (FAFSA or the Star Scholarship Certification of Ineligibility) before the scholarship can be applied. To qualify, you must be a graduating senior from a Chicago Public School or from one of the Chicago‑based Big Shoulders Fund partner Catholic high schools and have a cumulative GPA of 3.0 or higher.",
+  "confidence": "High",
+  "citations": [
+   "institution-ccc-star-scholarship::10",
+   "institution-ccc-star-scholarship::06",
+   "institution-ccc-star-scholarship::09"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "search_knowledge_base"
+  ],
+  "returned_ids": [
+   "institution-ccc-star-scholarship::01",
+   "institution-ccc-star-scholarship::02",
+   "institution-ccc-star-scholarship::03",
+   "institution-ccc-star-scholarship::04",
+   "institution-ccc-star-scholarship::06",
+   "institution-ccc-star-scholarship::09",
+   "institution-ccc-star-scholarship::10",
+   "institution-ccc-star-scholarship::12"
+  ],
+  "evidence": [
+   {
+    "source_id": "institution-ccc-star-scholarship::10",
+    "text": "### Register for the next semester Enroll in classes at my.ccc.edu. ### Is the Star Scholarship based on financial need? No—but students are required to complete their applicable financial aid process, as the Star Scholarship is a last-dollar scholarship which covers tuition and books not covered by financial aid from federal/state grants."
+   },
+   {
+    "source_id": "institution-ccc-star-scholarship::06",
+    "text": "### Who Is Eligible for this Program? Chicago Public High School graduating seniors and graduating seniors from one of our Chicago-based Big Shoulders Fund partnered Catholic high schools who meet these academic requirements: - Graduate from a Chicago-based partner high school with a 3.0 or higher GPA"
+   },
+   {
+    "source_id": "institution-ccc-star-scholarship::09",
+    "text": "### Complete the FAFSA Fill out and submit the Free Application for Federal Student Aid (FAFSA). All financial aid verification processes must be complete and financial aid award package must be processed. If you are unable to file a FAFSA, fill out the Star Scholarship Certification of Ineligibility to File for Financial Aid form on the student portal once you’ve been admitted to City Colleges."
+   }
+  ],
+  "fallback": false,
+  "seconds": 310.6,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 5,
+   "supported": 5,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g005": {
+  "question": "My aid status says verification. What does that mean and what do I do?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "When your aid status shows “verification,” the school has selected your FAFSA for a closer review. This does not mean you did anything wrong; students can be chosen at random or the school may verify all FAFSA forms. You will see a note about verification in the “Next Steps” tab of your FAFSA Submission Summary. After that, the Financial Aid Office will contact you (usually by email or portal message) asking for documentation such as tax returns, W‑2s, or proof of income. Gather the requested documents and submit them as soon as possible. If you need help figuring out exactly what to provide, you can get in‑person assistance at the City Colleges of Chicago Financial Aid Office.",
+  "confidence": "High",
+  "citations": [
+   "federal-fafsa-submission-summary::09",
+   "institution-ccc-apply-financial-aid::02"
+  ],
+  "has_contact": true,
+  "contact": "Financial Aid Office (at your college)",
+  "tools": [
+   "search_knowledge_base",
+   "search_knowledge_base",
+   "escalate_to_human"
+  ],
+  "returned_ids": [
+   "federal-fafsa-parent-steps::06",
+   "federal-fafsa-parent-steps::10",
+   "federal-fafsa-parent-steps::15",
+   "federal-fafsa-student-steps::04",
+   "federal-fafsa-student-steps::13",
+   "federal-fafsa-submission-summary::09",
+   "federal-financial-aid-glossary::07",
+   "federal-financial-aid-glossary::12",
+   "institution-ccc-apply-financial-aid::02",
+   "institution-ccc-apply-financial-aid::03",
+   "institution-ccc-registration::04",
+   "institution-ccc-star-scholarship::09",
+   "institution-ccc-transfer-services::53",
+   "programs:ccc-financial-aid-offices"
+  ],
+  "evidence": [
+   {
+    "source_id": "federal-fafsa-submission-summary::09",
+    "text": "## 7. How To Check if You Were Selected for Verification On the “Next Steps” tab of your FAFSA Submission Summary, you can check if you’ve been selected for verification of your aid eligibility. If you’ve been selected for verification, you’ll see a note in the “Next Steps” section of your FAFSA Submission Summary. Be on the lookout for communications from your school about documentation that you may need to provide. Being selected for verification doesn’t mean you’re being accused of doing anything wrong. Some students are selected randomly, and some schools verify all students’ FAFSA forms. If you are selected for verification, your school(s) will contact you to indicate what documentation you must submit and by what date. Make sure you provide all documentation as soon as possible because the school won’t be able to process your financial aid until it receives the information it requested."
+   },
+   {
+    "source_id": "institution-ccc-apply-financial-aid::02",
+    "text": "To start the online FAFSA form, select “Log In To Start.” You’ll be taken to the “Log In” page to enter your account username and password. After logging in, you’ll be given the option to select your applicable role to fill out the FAFSA form: “Student” or “Parent.” You (the student) should select “Student.” If a parent wants to start their dependent child’s FAFSA form, they should select the “Parent” option. Submitting FAFSA is free. You should never pay for assistance with completing your FAFSA. You can receive in-person assistance at your college [Financial Aid Office](https://www.ccc.edu/departments/Office). Additionally, the [Federal Student Aid](https://studentaid.gov/sa/fafsa/filling-out) web site provides a number of tools and help resources. Make sure that you: - Type information carefully (we often see mistakes on names, birthdays, and social security numbers) - Sign and submit your FAFSA (check that your status is “submitted”) You will need to monitor your student portal *To Do* list and your [CCC email](http://mail.ccc.edu/), as we may request additional information. You can access both your student portal and email by logging into [my.ccc.edu](http://my.ccc.edu) using your CCC username and password. You will receive notification of your financial aid award package in your [CCC student email](http://mail.ccc.edu/) and can monitor your financial aid in [my.ccc.edu](https://my.ccc.edu/). Note that if you add, drop, or withdraw from classes, receive any additional ou ..."
+   }
+  ],
+  "fallback": false,
+  "seconds": 61.2,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 6,
+   "supported": 5,
+   "score": 0.8333333333333334,
+   "unsupported": [
+    "After that, the Financial Aid Office will contact you (usually by email or portal message) asking for documentation such as tax returns, W‑2s, or proof of income."
+   ],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g006": {
+  "question": "I work 35 hours a week. Can I be a full-time student and keep my aid?",
+  "language": "en",
+  "behavior": "partial",
+  "answer": "I could not find information in the documents about whether a student working 35 hours a week can remain a full‑time student and keep financial aid.",
+  "confidence": "Low",
+  "citations": [],
+  "has_contact": true,
+  "contact": "Financial Aid Office (at your college)",
+  "tools": [
+   "escalate_to_human"
+  ],
+  "returned_ids": [
+   "programs:ccc-financial-aid-offices"
+  ],
+  "evidence": [],
+  "fallback": false,
+  "seconds": 22.3,
+  "model": "openai/gpt-oss-120b"
+ },
+ "g007": {
+  "question": "Where can I get help with food or emergency costs on campus?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "You can get food and emergency‑cost assistance on campus through your college’s Wellness Center.  The Wellness Center runs a food pantry at every City College, offers the Food Security for Life Initiative (free grab‑and‑go snacks at all colleges and ready‑to‑take‑home meals at Malcolm X, Kennedy‑King, and Olive‑Harvey Colleges), and can refer you to SNAP work‑requirement help.  It also provides referrals for emergency groceries, housing, and other basic needs.",
+  "confidence": "High",
+  "citations": [
+   "programs:ccc-food-pantries",
+   "programs:ccc-food-security-initiative",
+   "programs:ccc-snap-work-requirement-help",
+   "programs:ccc-wellness-centers"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "match_programs"
+  ],
+  "returned_ids": [
+   "programs:ccc-child-care-referrals",
+   "programs:ccc-food-pantries",
+   "programs:ccc-food-security-initiative",
+   "programs:ccc-snap-work-requirement-help",
+   "programs:ccc-wellness-centers"
+  ],
+  "evidence": [
+   {
+    "source_id": "programs:ccc-food-pantries",
+    "text": "Food pantries at every college. There is a food pantry at every City College, and students are encouraged to use them as needed. Contact your college's Wellness Center for questions, hours, locations, and additional resources. Free grab-and-go snacks are also available at every college (City Colleges guide dated November 18, 2025). Contact: Wellness Center (at your college) https://ccc.edu/wellnesscenter . Hours: not listed."
+   },
+   {
+    "source_id": "programs:ccc-food-security-initiative",
+    "text": "Food Security for Life Initiative. City Colleges expanded its partnership with the Greater Chicago Food Depository. As of November 18, 2025: free grab-and-go snacks at every college; ready-to-take-home meals at Malcolm X, Kennedy-King, and Olive-Harvey Colleges (planned for all seven); and an expanded market planned to open at Kennedy-King in January 2026, with markets planned for all seven colleges. Check with your Wellness Center for what is available now. Contact: Wellness Center (at your college) https://ccc.edu/wellnesscenter . Hours: not listed."
+   },
+   {
+    "source_id": "programs:ccc-snap-work-requirement-help",
+    "text": "Help with SNAP work requirements. Beginning December 1, 2025, many adults ages 18-64 without dependents under 14 face new federal work or volunteer requirements to keep receiving SNAP, with monthly reporting of hours. Some adults qualify for exemptions: manage your case in the ABE Manage My Case portal or call the Illinois Department of Human Services. City Colleges AmeriCorps VISTA members can connect you to volunteer opportunities that meet the requirements. Contact: Illinois Department of Human Services (IDHS); AmeriCorps VISTA members at City Colleges 1-800-843-6154. Hours: not listed."
+   },
+   {
+    "source_id": "programs:ccc-wellness-centers",
+    "text": "Wellness Centers. Our Wellness Centers offer personal and group counseling, stress and time management coaching, and referrals to community resources including low-cost medical/dental care, emergency housing, groceries, legal services and child care. Contact: Wellness Center (at your college) https://ccc.edu/wellnesscenter . Hours: not listed."
+   }
+  ],
+  "fallback": false,
+  "seconds": 27.9,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 7,
+   "supported": 6,
+   "score": 0.8571428571428571,
+   "unsupported": [
+    "The Wellness Center can refer you to SNAP work‑requirement help."
+   ],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g008": {
+  "question": "When does the spring semester start and when is the last day to drop a class?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "The spring 2027 semester begins on January 11, 2027 (first day of class for the regular 16‑week session). The last day to drop a class (student‑initiated withdrawal) for that regular 16‑week session is April 8, 2027.",
+  "confidence": "High",
+  "citations": [
+   "deadlines:ccc-spring27-first-day-16wk",
+   "deadlines:ccc-spring27-withdrawal-16wk",
+   "institution-ccc-academic-calendar::05"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "lookup_deadlines",
+   "search_knowledge_base"
+  ],
+  "returned_ids": [
+   "deadlines:ccc-fy2026-rates-cutoff",
+   "deadlines:ccc-spring27-first-day-12wk",
+   "deadlines:ccc-spring27-first-day-16wk",
+   "deadlines:ccc-spring27-late-reg-end-16wk",
+   "deadlines:ccc-spring27-open-reg-deadline-12wk",
+   "deadlines:ccc-spring27-open-reg-deadline-16wk",
+   "deadlines:ccc-spring27-sched-rev-end-16wk",
+   "deadlines:ccc-spring27-term-end",
+   "deadlines:ccc-spring27-withdrawal-16wk",
+   "deadlines:ccc-winter26-classes-start",
+   "institution-ccc-academic-calendar::00",
+   "institution-ccc-academic-calendar::01",
+   "institution-ccc-academic-calendar::02",
+   "institution-ccc-academic-calendar::03",
+   "institution-ccc-academic-calendar::04",
+   "institution-ccc-academic-calendar::05",
+   "institution-ccc-academic-calendar::06",
+   "institution-ccc-academic-calendar::07"
+  ],
+  "evidence": [
+   {
+    "source_id": "deadlines:ccc-spring27-first-day-16wk",
+    "text": "First day of class (1st 8-week and Regular 16-week sessions): 2027-01-11 (Spring 2027). Applies to: enrolled. Calendar is subject to change; contact the college."
+   },
+   {
+    "source_id": "deadlines:ccc-spring27-withdrawal-16wk",
+    "text": "Last day for student-initiated withdrawal (Regular 16-week session): 2027-04-08 (Spring 2027). Applies to: enrolled. Calendar is subject to change; contact the college."
+   },
+   {
+    "source_id": "institution-ccc-academic-calendar::05",
+    "text": "- Last day for student-initiated withdrawal: 1st 8-week session: February 21, 2027 (Sunday); Regular 16-week session: Apr 8, 2027 (Thursday); 12-week session: April 15, 2027 (Thursday); 2nd 8-week session: April 22, 2027 (Thursday) - Session end date: March 07, 2027 (Sunday); May 08, 2027 (Saturday) - Term ends (last day of classes): May 08, 2027 (Saturday)"
+   }
+  ],
+  "fallback": false,
+  "seconds": 67.1,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 2,
+   "supported": 2,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g009": {
+  "question": "My parents do not have Social Security numbers. Can I still fill out the FAFSA?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "Yes. Parents who do not have a Social Security number can still be entered on the FAFSA. When they create an FSA ID they select “I am a parent of a student who is applying for aid, and I do not have an SSN” and verify their identity with knowledge‑based questions. Because the parents have no SSN, you will remain a dependent student and will not be eligible for a Federal Pell Grant or other need‑based federal aid; you may still qualify for a Direct Unsubsidized Loan.",
+  "confidence": "High",
+  "citations": [
+   "state-isac-non-eligible-noncitizens::08",
+   "federal-dependency-status::08"
+  ],
+  "has_contact": true,
+  "contact": "Financial Aid Office (at your college)",
+  "tools": [
+   "search_knowledge_base",
+   "escalate_to_human"
+  ],
+  "returned_ids": [
+   "federal-dependency-status::08",
+   "federal-fafsa-checklist::01",
+   "federal-fafsa-parent-steps::05",
+   "federal-fafsa-parent-steps::06",
+   "federal-fafsa-student-steps::08",
+   "institution-ccc-apply-financial-aid::01",
+   "programs:ccc-financial-aid-offices",
+   "state-isac-non-eligible-noncitizens::07",
+   "state-isac-non-eligible-noncitizens::08"
+  ],
+  "evidence": [
+   {
+    "source_id": "state-isac-non-eligible-noncitizens::08",
+    "text": "Parent contributors on the FAFSA are not required to have an SSN to complete the parent portion of the form. Parents are, however, required to have an FSA ID to sign the form electronically. During the creation of the FSA ID, the parent will check “I am a parent of a student who is applying for aid, and I do not have an SSN”. Parents will be asked to verify their identity through a series of knowledge-based questions. If a student or parent is a DACA participant, the assigned SSN is valid to be used to create the FSA ID."
+   },
+   {
+    "source_id": "federal-dependency-status::08",
+    "text": "## My Parents Refuse To Provide Information If your parents refuse to add their information to your FAFSA form, it doesn't make you an independent student, and you won't be eligible for a Federal Pell Grant or other types of federal student aid. You may be eligible only for a limited amount of a Direct Unsubsidized Loan. Learn what it means to apply only for a Direct Unsubsidized Loan."
+   }
+  ],
+  "fallback": false,
+  "seconds": 47.2,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 5,
+   "supported": 5,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g010": {
+  "question": "How much does tuition cost per credit hour if I live in Chicago?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "The tuition for in‑district (City of Chicago) students is $163 per credit hour for FY 27.",
+  "confidence": "High",
+  "citations": [
+   "institution-ccc-tuition::01"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "search_knowledge_base"
+  ],
+  "returned_ids": [
+   "institution-ccc-transfer-services::26",
+   "institution-ccc-transfer-services::49",
+   "institution-ccc-transfer-services::50",
+   "institution-ccc-tuition::01",
+   "institution-ccc-tuition::02",
+   "institution-ccc-tuition::04",
+   "institution-ccc-tuition::05",
+   "institution-ccc-tuition::09"
+  ],
+  "evidence": [
+   {
+    "source_id": "institution-ccc-tuition::01",
+    "text": "## FY27 Credit & Pre-Credit Tuition Rates (Per Credit Hour) - In-District: Credit $163; Pre-Credit (1/2 of Credit Hour Rate) $82 - Out-of-District: Credit $429; Pre-Credit (1/2 of Credit Hour Rate) $215 - Out-of-State: Credit $538; Pre-Credit (1/2 of Credit Hour Rate) $269 - International: Credit $538; Pre-Credit (1/2 of Credit Hour Rate) $269"
+   }
+  ],
+  "fallback": false,
+  "seconds": 47.1,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 2,
+   "supported": 2,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g011": {
+  "question": "What is a Federal Pell Grant and who can get one?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "A Federal Pell Grant is a need‑based grant that provides money to help pay for college. It is awarded to undergraduate students who demonstrate exceptional financial need and does not have to be repaid. Any undergraduate student who has not yet earned a bachelor’s, graduate, or professional degree can be eligible if they have sufficient financial need as shown on the FAFSA and meet the basic eligibility requirements (U.S. citizenship or eligible non‑citizen status, satisfactory academic progress, enrollment in an eligible program, and no disqualifying circumstances).",
+  "confidence": "High",
+  "citations": [
+   "federal-pell-grants::01",
+   "federal-pell-grants::03"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "search_knowledge_base"
+  ],
+  "returned_ids": [
+   "federal-financial-aid-glossary::06",
+   "federal-pell-grants::00",
+   "federal-pell-grants::01",
+   "federal-pell-grants::02",
+   "federal-pell-grants::03",
+   "federal-pell-grants::04",
+   "federal-pell-grants::05",
+   "federal-pell-grants::06"
+  ],
+  "evidence": [
+   {
+    "source_id": "federal-pell-grants::01",
+    "text": "## What is a Federal Pell Grant? A Federal Pell Grant is a type of grant that provides funds to help pay for school. Pell Grants are typically awarded to undergraduate students who display exceptional financial need. Unlike federal student loans, Pell Grants don’t have to be paid back except under certain circumstances. Millions of Pell Grants are awarded each year to eligible undergraduate students who submit the Free Application for Federal Student Aid (FAFSA®) form. Pell Grants have been around for more than 50 years—the program started in 1972 to address the growing need for financial assistance for undergraduate students. Since then, millions of Pell Grants have been awarded to eligible students who submitted the FAFSA form each year they attended school. The Federal Pell Grant Program is the single largest source of grant aid for college, career school, and trade school."
+   },
+   {
+    "source_id": "federal-pell-grants::03",
+    "text": "## Who is eligible for Federal Pell Grants? Any undergraduate student, regardless of age, who hasn’t earned a bachelor’s, graduate, or professional degree may be eligible for a Federal Pell Grant if they have financial need and meet a few basic requirements. Note: If you’re confined or incarcerated in a federal or state facility, you may be eligible for a Federal Pell Grant if you’re enrolled in an approved prison education program. Don’t let the term “financial need” make you assume that you won’t qualify for a Pell Grant. Your eligibility for a Pell Grant is based on more than just your (or your family’s) income. The federal government will also consider your family size, tax filing status, and the federal poverty guidelines to determine your eligibility for a Pell Grant. If you already completed the FAFSA form, you’ll be able to find your estimated Pell Grant award on your FAFSA Submission Summary. If you haven’t submitted your FAFSA form yet, you can see how much in Pell Grant funds you may qualify for by using the Federal Student Aid Estimator. Keep in mind that even though the Federal Student Aid Estimator has a “Submit” button, it’s just a tool that provides an estimate of how much federal student aid you may be eligible to receive. You won’t receive any federal student aid if you don’t complete a FAFSA form."
+   }
+  ],
+  "fallback": false,
+  "seconds": 51.9,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 5,
+   "supported": 4,
+   "score": 0.8,
+   "unsupported": [
+    "Basic eligibility requirements include U.S. citizenship or eligible non‑citizen status, satisfactory academic progress, enrollment in an eligible program, and no disqualifying circumstances."
+   ],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g012": {
+  "question": "What are the three FAFSA deadlines I need to know?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "The three FAFSA‑related deadlines you need to know are:\n1. Federal FAFSA deadline – June 30, 2027 (last day to submit the 2026‑27 FAFSA).\n2. State MAP priority deadline – February 1, 2027 (date for returning MAP recipients to file the FAFSA or Alternative Application).\n3. State MAP suspension deadline – April 23, 2026 (last day to apply for 2026‑27 MAP before awards go into suspense).",
+  "confidence": "High",
+  "citations": [
+   "deadlines:fed-fafsa-federal-deadline-2026-27",
+   "deadlines:state-map-priority-2027-28",
+   "deadlines:state-map-suspension-2026-27"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "lookup_deadlines"
+  ],
+  "returned_ids": [
+   "deadlines:fed-fafsa-federal-deadline-2026-27",
+   "deadlines:state-map-priority-2027-28",
+   "deadlines:state-map-suspension-2026-27"
+  ],
+  "evidence": [
+   {
+    "source_id": "deadlines:fed-fafsa-federal-deadline-2026-27",
+    "text": "Federal deadline: last day to submit the 2026-27 FAFSA: 2027-06-30 (2026-27). Applies to: all. Source says the federal FAFSA deadline is June 30 for each academic year. The 2026-27 award year runs July 1, 2026 to June 30, 2027. School and state deadlines are usually earlier."
+   },
+   {
+    "source_id": "deadlines:state-map-priority-2027-28",
+    "text": "Example MAP priority date: returning MAP recipients file the FAFSA or Alternative Application by this date: 2027-02-01 (2027-28). Applies to: enrolled. ISAC FAQ gives February 1, 2027 as the example for students who received MAP in 2026-27 and plan to attend in 2027-28. ISAC announces the priority date each year; confirm on isac.org."
+   },
+   {
+    "source_id": "deadlines:state-map-suspension-2026-27",
+    "text": "Last day to apply for 2026-27 MAP before awards go into suspense (waiting list): 2026-04-23 (2026-27). Applies to: applying. FAFSAs received after April 23, 2026 are placed in suspense for 2026-27 MAP, with no MAP money unless more funding becomes available. The FAFSA is still needed for other aid."
+   }
+  ],
+  "fallback": false,
+  "seconds": 23.6,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 3,
+   "supported": 3,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g013": {
+  "question": "What does independent student mean on the FAFSA and why does it matter?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "On the FAFSA, you are classified as an independent student if you meet any of the federal criteria—being 24 years old or older by Jan. 1 of the aid year, married, a graduate or professional student, a veteran, a member of the U.S. armed forces, an orphan, a ward of the court, a current or former foster youth, or having been in a legal guardianship—or if you answer “yes” to any of the dependency‑status questions on the form. In special “unusual circumstances” you may be granted provisional independent status, which also lets you file without parent information. This matters because independent students report only their own (and possibly a spouse’s) income and assets, so parental finances are excluded from the need‑analysis. Excluding parent data usually lowers the Expected Family Contribution, making you eligible for more need‑based federal aid (grants, work‑study, loans) and for some scholarships that target students with lower family contributions.",
+  "confidence": "High",
+  "citations": [
+   "federal-financial-aid-glossary::09",
+   "federal-dependency-status::05",
+   "federal-financial-aid-glossary::11",
+   "federal-financial-aid-glossary::03",
+   "federal-dependency-status::06"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "search_knowledge_base"
+  ],
+  "returned_ids": [
+   "federal-dependency-status::05",
+   "federal-dependency-status::06",
+   "federal-dependency-status::08",
+   "federal-financial-aid-glossary::03",
+   "federal-financial-aid-glossary::04",
+   "federal-financial-aid-glossary::09",
+   "federal-financial-aid-glossary::11",
+   "federal-financial-aid-glossary::16"
+  ],
+  "evidence": [
+   {
+    "source_id": "federal-financial-aid-glossary::09",
+    "text": "## Who is an independent student? On the [Free Application for Federal Student Aid (FAFSA®) form](https://studentaid.gov/h/apply-for-aid/fafsa), you’ll be considered an independent student if you meet one of the following criteria: - at least 24 years old or older by Jan. 1 of the school year for which you are applying for financial aid - married (and not separated) - a graduate or professional student - a veteran - a member of the U.S. armed forces - an orphan - a ward of the court - a current or former foster youth - in a legal guardianship (now or in the past) - someone with legal dependents other than a spouse - an emancipated minor - unaccompanied and homeless or at risk of becoming homeless (with a determination from an individual at an eligible agency) If you’re an independent student, you’ll report only your own information (and your spouse’s information if you’re married) on the FAFSA form. Read more about [dependency status](https://studentaid.gov/apply-for-aid/fafsa/filling-out/dependency)."
+   },
+   {
+    "source_id": "federal-dependency-status::05",
+    "text": "## Answered “Yes” to One or More of the Questions Above If you answered “yes” to any of the questions, you’re considered an independent student for federal student aid purposes. Your parents won’t be required to add their information to your FAFSA form."
+   },
+   {
+    "source_id": "federal-financial-aid-glossary::11",
+    "text": "## Who is a provisionally independent student? In some situations, you may be granted a dependency status of “provisionally independent” on the [Free Application for Federal Student Aid (FAFSA®) form](https://studentaid.gov/h/apply-for-aid/fafsa). If you indicate that you have [unusual circumstances](https://studentaid.gov/help/unusual-circumstances) on your FAFSA form, you’ll be considered a provisionally independent student and can submit the FAFSA form without parent information. Unusual circumstances refer to a situation where a student is unable to contact a parent or where contact with a parent would pose a risk."
+   },
+   {
+    "source_id": "federal-financial-aid-glossary::03",
+    "text": "## What is dependency status? [Dependency status](https://studentaid.gov/apply-for-aid/fafsa/filling-out/dependency) refers to whether you’re considered a dependent, independent, or provisionally independent student when you fill out the [Free Application for Federal Student Aid (FAFSA®) form](https://studentaid.gov/h/apply-for-aid/fafsa). An independent or provisionally independent student reports only their own information (and their spouse’s information if they’re married). A dependent student reports their own and their parents’ information."
+   },
+   {
+    "source_id": "federal-dependency-status::06",
+    "text": "## Answered “No” to Every Question If you answered “no” to every question, you’re considered a dependent student for federal student aid purposes. Your parents must provide their information on your FAFSA form. For the purposes of federal student aid, the following reasons alone won't make you an independent student: - You live apart from your parents. - Your parents don't claim you as a dependent on their tax return."
+   }
+  ],
+  "fallback": false,
+  "seconds": 32.3,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 17,
+   "supported": 14,
+   "score": 0.8235294117647058,
+   "unsupported": [
+    "Excluding parent data usually lowers the Expected Family Contribution.",
+    "Lower EFC makes you eligible for more need‑based federal aid (grants, work‑study, loans).",
+    "Lower EFC also makes you eligible for some scholarships that target students with lower family contributions."
+   ],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g014": {
+  "question": "What is Federal Work-Study and does it count against my future aid?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "Federal Work‑Study (FWS) is a federal program that provides part‑time jobs for students with financial need. The earnings you receive from a Federal Work‑Study job are not counted as income when your school calculates your next year’s federal aid award, so they do not reduce the amount of future student aid you may receive.",
+  "confidence": "High",
+  "citations": [
+   "federal-financial-aid-glossary::17",
+   "federal-work-study::07"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "search_knowledge_base"
+  ],
+  "returned_ids": [
+   "federal-financial-aid-glossary::17",
+   "federal-work-study::00",
+   "federal-work-study::01",
+   "federal-work-study::03",
+   "federal-work-study::04",
+   "federal-work-study::06",
+   "federal-work-study::07",
+   "federal-work-study::08"
+  ],
+  "evidence": [
+   {
+    "source_id": "federal-financial-aid-glossary::17",
+    "text": "## What is work-study? [Federal Work-Study](https://studentaid.gov/understand-aid/types/work-study) provides part-time jobs to students with financial need. Students can gain valuable work experience while earning money to help pay for college, career school, or trade school expenses. To find out if your school participates in the Federal Work-Study Program, check with the financial aid office. If they do, submit your [Free Application for Federal Student Aid (FAFSA®) form](https://studentaid.gov/h/apply-for-aid/fafsa) as early as possible to see if you’re eligible. If you accept a work-study job, you’ll be paid at least once a month. <!-- Copied from Internet Archive snapshot 20261028203831. Only 18 selected terms are included. -->"
+   },
+   {
+    "source_id": "federal-work-study::07",
+    "text": "## 7. Work-study earnings won’t reduce your future student aid. When your fill out your FAFSA form each year, you (and your family, if applicable) will provide consent and approval to have your federal tax information transferred directly from the IRS into your FAFSA form. Then your income (and/or your family’s income) will be used to help determine how much federal student aid you’ll be offered. However, your earnings from a Federal Work-Study job won’t be included as part of your total income when your school calculates your aid offer. This means the money you make from a work-study job won’t impact your student aid offer the next year. If you need help filling out your FAFSA form, reach out to your school’s financial aid office."
+   }
+  ],
+  "fallback": false,
+  "seconds": 32.3,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 2,
+   "supported": 2,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g015": {
+  "question": "How do I transfer from City Colleges to a four-year university?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "City Colleges provides Transfer Centers that help you research where you want to attend, learn about transferable courses, and apply for transfer scholarships. The Transfer Services office offers guaranteed‑admission agreements with many four‑year colleges and universities and provides scholarship assistance. Transfer Services also runs workshops with partner universities (such as Illinois State University’s Redbird Promise and Illinois Wesleyan University’s Titan Transfer Pledge) that give details on admission pathways.",
+  "confidence": "High",
+  "citations": [
+   "institution-ccc-student-resources::01",
+   "institution-ccc-transfer-services::00",
+   "institution-ccc-transfer-services::07",
+   "institution-ccc-transfer-services::14",
+   "institution-ccc-transfer-services::21",
+   "institution-ccc-transfer-services::22"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "search_knowledge_base"
+  ],
+  "returned_ids": [
+   "institution-ccc-student-resources::01",
+   "institution-ccc-transfer-services::00",
+   "institution-ccc-transfer-services::07",
+   "institution-ccc-transfer-services::14",
+   "institution-ccc-transfer-services::21",
+   "institution-ccc-transfer-services::22",
+   "institution-ccc-transfer-services::32",
+   "institution-ccc-transfer-services::47"
+  ],
+  "evidence": [
+   {
+    "source_id": "institution-ccc-student-resources::01",
+    "text": "### Transfer to a 4-year college Our Transfer Centers can help you transition to a four-year college including researching where you want to attend, learning about transferable courses, and applying for transfer scholarships. ccc.edu/transfer"
+   },
+   {
+    "source_id": "institution-ccc-transfer-services::00",
+    "text": "# Transfer Services at City Colleges of Chicago (page timestamp shown on the source page: 2026-10-23) Transfer [Edith Mauro](https://pages.ccc.edu/author/emauro1/) 2026-10-23T11:57:12-05:00 ### Find your future with CCC: - Save thousands of dollars on your education by taking transferrable classes here, then finishing your bachelor’s degree at a four-year institution. - Take advantage of **guaranteed admissions** from City Colleges to an array of colleges and universities across the country and scholarships designed specifically for transfer students. - City Colleges is part of the **[Illinois Articulation Initiative (IAI)](https://www.ccc.edu/departments/Pages/Illinois-Articulation-Initiative-(IAI).aspx)**, which means when you take IAI classes here, they are guaranteed to transfer to any IAI college or university across the state. You can find a list of our IAI approved courses in our [Academic Catalog](https://catalog.ccc.edu/iai-gecc/)."
+   },
+   {
+    "source_id": "institution-ccc-transfer-services::07",
+    "text": "### [Scholarship Assistance](https://www.ccc.edu/departments/Pages/Transferring-to-4-Year-Institutions-Scholarship-Resources.aspx) We can teach you how to research scholarships that help you fund your college education."
+   },
+   {
+    "source_id": "institution-ccc-transfer-services::14",
+    "text": "| College Campus | University Partner | Name of Partnership | Partnership Type | Modality | Affiliation | Website | |---|---|---|---|---|---|---| | All CCC College Campuses | Illinois State University | Redbird Promise | Open Access Transfer | In-person | Public | [Learn More](https://illinoisstate.edu/admissions/transfer/redbird-promise/) | | All CCC College Campuses | Illinois Wesleyan University | Titan Transfer Pledge | Open Access Transfer | In-person | Private | [Learn More](https://www.iwu.edu/admissions/transfer/titan-transfer-pledge.html#:~:text=The%20Illinois%20Wesleyan%20University%20Titan,the%20TTP%20to%20guarantee%20admission.) | | All CCC College Campuses | Indiana Tech | Indiana Tech Tuition Discount and Admissions Agreement | Admission Partnership | Online | Private | [Learn More](https://registrar.indianatech.edu/transfer-agreements/) | | All CCC College Campuses | Kendall College | Kendall College Star Scholarship | Chicago Star Scholarship | In-person | Private | [Learn More](https://nl.edu/partnerships/two-and-four-year-higher-education-institutions/ccc-partnership/kendall-college-star-scholar/) | | All CCC College Campuses | Lincoln University of Missouri | Lincoln University of Missouri Agreement | Admission Partnership | In-person | HBCU Public | [Learn More](http://lincolnu.beacontest.com/admissions/transfer/city-colleges-chicago.html) | | All CCC College Campuses | Lincoln University of Missouri | Lincoln University of Missouri Star Scholarship | Chic ..."
+   },
+   {
+    "source_id": "institution-ccc-transfer-services::21",
+    "text": "| College Campus | University Partner | Name of Partnership | Partnership Type | Modality | Affiliation | Website | |---|---|---|---|---|---|---| | All CCC College Campuses | University of Illinois Chicago (UIC) | UIC Transfer Chancellor’s Fellows Star Scholarship | Chicago Star Scholarship | In-person & Online | HSI Public | [Learn More](https://admissions.uic.edu/transfer-chancellors-fellows-aim-high-star-scholarship) | | All CCC College Campuses | University of Illinois Springfield (UIS) | Transfer Guarantee | Open Access Transfer | In-person | Public | [Learn More](https://www.uaps.uillinois.edu/transfer_guarantee) | | All CCC College Campuses | University of Illinois Urbana-Champaign (UIUC) | UIUC Engineering Pathways | Program Articulation | In-person | Public | [Learn More](https://grainger.illinois.edu/admissions/undergraduate/pathways#howtoapply) | | All CCC College Campuses | University of Illinois Urbana-Champaign (UIUC) | UIUC Guaranteed Admission | Admission Partnership | in-person | Public | [Learn More](https://www.admissions.illinois.edu/ccc-pathway/) | | All CCC College Campuses | Valparaiso University | Valpo Guaranteed Admissions for College of Business and Engineering Pathways | Admission Partnership | In-person | Private | [Learn More](https://www.valpo.edu/admission-aid/transfer/transfer-credits/community-college-partners/city-colleges-of-chicago/) | | All CCC College Campuses | Western Governors University | WGU Transfer Admission Guarantee | Admission  ..."
+   },
+   {
+    "source_id": "institution-ccc-transfer-services::22",
+    "text": "| College Campus | University Partner | Name of Partnership | Partnership Type | Modality | Affiliation | Website | |---|---|---|---|---|---|---| | All CCC College Campuses | Western Governors University | WGU Onward With Learning (OWL) Program | Admission Partnership | Online | Private | [Learn More](https://partners.wgu.edu/transferring-page?stateId=13&instId=343) | | All CCC College Campuses | Western Illinois University (WIU) | Guaranteed Admissions Programs | Open Access Transfer | In-person | Public | [Learn More](https://www.wiu.edu/student_success/undergraduate_admissions/gap/index.php) | | All CCC College Campuses | Western Illinois University (WIU) | WIU Star Scholarship | Chicago Star Scholarship | In-person | Public | [Learn More](https://www.wiu.edu/admissions/star_scholarship.php) |"
+   }
+  ],
+  "fallback": false,
+  "seconds": 53.0,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 8,
+   "supported": 7,
+   "score": 0.875,
+   "unsupported": [
+    "Transfer Services also runs workshops with partner universities (such as Illinois State University’s Redbird Promise and Illinois Wesleyan University’s Titan Transfer Pledge) that give details on admission pathways."
+   ],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g016": {
+  "question": "After I register for classes, what do I have to do about paying for them?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "After you register for classes, you must verify how you will pay for them. Go to www.ccc.edu/payforcollege, locate your payment‑verification deadline in the student portal, choose a payment method (e.g., tuition payment plan, scholarship, grant, etc.), and submit the verification by the deadline. If you miss the deadline you will lose your spot in the registered classes and would have to re‑register if the courses are still open.",
+  "confidence": "High",
+  "citations": [
+   "institution-ccc-registration::04"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "search_knowledge_base"
+  ],
+  "returned_ids": [
+   "institution-ccc-registration::00",
+   "institution-ccc-registration::01",
+   "institution-ccc-registration::02",
+   "institution-ccc-registration::03",
+   "institution-ccc-registration::04",
+   "institution-ccc-registration::05",
+   "institution-ccc-transfer-services::53",
+   "institution-ccc-transfer-services::56"
+  ],
+  "evidence": [
+   {
+    "source_id": "institution-ccc-registration::04",
+    "text": "### Step Four: Verify Your Tuition Payment After you register for classes, you must verify how you plan to pay for them. Visit www.ccc.edu/payforcollege to learn more, including how to find your payment verification deadline in the student portal. If you do not meet the deadline, you will lose your spot in all registered classes. You will then have to re-register for all of your classes, if they are still open."
+   }
+  ],
+  "fallback": false,
+  "seconds": 36.9,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 7,
+   "supported": 7,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g017": {
+  "question": "Does being undocumented affect whether I can enroll at City Colleges?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "Undocumented status does not affect your ability to enroll at City Colleges of Chicago. The college has open enrollment and does not ask about immigration status during admission.",
+  "confidence": "High",
+  "citations": [
+   "institution-ccc-undocumented-student-services::00",
+   "programs:ccc-undocumented-student-services"
+  ],
+  "has_contact": true,
+  "contact": "Undocumented Student Services Liaison (at your college)",
+  "tools": [
+   "search_knowledge_base",
+   "escalate_to_human"
+  ],
+  "returned_ids": [
+   "institution-ccc-undocumented-student-services::00",
+   "institution-ccc-undocumented-student-services::02",
+   "institution-ccc-undocumented-student-services::03",
+   "institution-ccc-undocumented-student-services::04",
+   "institution-ccc-undocumented-student-services::07",
+   "institution-ccc-undocumented-student-services::13",
+   "institution-ccc-undocumented-student-services::15",
+   "institution-ccc-undocumented-student-services::16",
+   "programs:ccc-undocumented-student-services",
+   "programs:il-non-eligible-noncitizen-resources"
+  ],
+  "evidence": [
+   {
+    "source_id": "institution-ccc-undocumented-student-services::00",
+    "text": "## All Are Welcome at City Colleges Welcome! We are glad you’re here. This is a space where undocumented students and their families can find guidance and resources to pursue a college education, learn English, or earn a high school diploma – and feel supported as they do so. There are also tools and information for faculty and staff to better assist undocumented students and their families. An undocumented status does not affect your admission to City Colleges – we are an open enrollment institution, and students are accepted all year. No one will ask you your status, and it is not part of the enrollment process. An undocumented status may, however, impact financial aid, scholarships, and grants. But we are here to help you navigate everything from paying your tuition to planning your class schedule, to helping you transfer to earn your bachelor’s degree or find a career that fits your skills and interests."
+   },
+   {
+    "source_id": "programs:ccc-undocumented-student-services",
+    "text": "Undocumented Student Services. Each City College has a liaison for undocumented students and allies, who can help you navigate college offices and programs and who will listen to things you do not feel comfortable sharing with just anyone. An undocumented status does not affect admission, and no one will ask your status as part of enrollment. It may affect financial aid, scholarships, and grants. Contact: Undocumented Student Services Liaison (at your college) https://colleges.ccc.edu/undocumented-student-services/ . Hours: not listed."
+   }
+  ],
+  "fallback": false,
+  "seconds": 56.9,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 3,
+   "supported": 3,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g018": {
+  "question": "I heard undocumented students lost state financial aid. Is that true and what should I do?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "Yes. A federal district‑court ruling on July 24 2026 says undocumented students are no longer eligible for Illinois state financial aid for the 2026‑2027 school year. Because this change affects your eligibility, you should:\n1. Contact the Financial Aid Office at City Colleges of Chicago to discuss your situation and any alternative resources.\n2. Look into private scholarships or the Illinois DREAM Fund, which may still be available to undocumented students.\n3. Ask the aid office about emergency assistance or payment‑plan options while you seek other funding.",
+  "confidence": "High",
+  "citations": [
+   "state-isac-alternative-application-faqs::00",
+   "state-isac-non-eligible-noncitizens::10"
+  ],
+  "has_contact": true,
+  "contact": "Financial Aid Office (at your college)",
+  "tools": [
+   "search_knowledge_base",
+   "escalate_to_human"
+  ],
+  "returned_ids": [
+   "programs:ccc-financial-aid-offices",
+   "state-isac-alternative-application-faqs::00",
+   "state-isac-alternative-application::00",
+   "state-isac-alternative-application::01",
+   "state-isac-map::00",
+   "state-isac-non-eligible-noncitizens::00",
+   "state-isac-non-eligible-noncitizens::06",
+   "state-isac-non-eligible-noncitizens::10",
+   "state-isac-priority-access-map::00"
+  ],
+  "evidence": [
+   {
+    "source_id": "state-isac-alternative-application-faqs::00",
+    "text": "## IMPORTANT NEWS REGARDING STATE FINANCIAL AID FOR UNDOCUMENTED STUDENTS: On July 24, 2026, a federal district court ruled that undocumented students are no longer eligible to receive financial assistance from the Illinois Student Assistance Commission (ISAC) for the 2026-2027 school year. The court’s ruling is the result of the Trump Administration suing the State of Illinois to deny college access to undocumented students who have graduated from Illinois high schools. We know this court decision brings tremendous uncertainty and financial challenges for Illinois undocumented students. This is a developing situation as the state explores options and students and families should check back for updates from the Commission as they become available. In the meantime, please see our [Student and Family FAQs](https://www.isac.org/students/before-college/financial-aid-planning/retention-of-illinois-rise-act/student-family-faqs-2026-27-school-year)."
+   },
+   {
+    "source_id": "state-isac-non-eligible-noncitizens::10",
+    "text": "The Illinois DREAM Act also made the State’s 529 college savings and prepaid tuition programs available to Illinoisans with Individual Taxpayer Identification Numbers (ITIN), regardless of whether they have Social Security Numbers. This means that those undocumented Illinoisans with ITINs are eligible to participate in the Bright Start and Bright Directions college savings plans and the College Illinois! Prepaid Tuition Program. For more information about DREAM Fund scholarships, visit the [Illinois Dream Fund’s Facebook page](https://www.facebook.com/ILDREAMFund/)."
+   }
+  ],
+  "fallback": false,
+  "seconds": 50.0,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 2,
+   "supported": 1,
+   "score": 0.5,
+   "unsupported": [
+    "Look into private scholarships or the Illinois DREAM Fund, which may still be available to undocumented students."
+   ],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g019": {
+  "question": "I am a DACA student. Can I apply for a MAP grant with the Alternative Application?",
+  "language": "en",
+  "behavior": "partial",
+  "answer": "A federal district‑court ruling for the 2026‑27 school year removed eligibility for undocumented students, including DACA recipients, from all ISAC financial‑aid programs such as the MAP grant. The 2026‑27 Alternative Application is therefore not available for DACA students. In general, if a student can submit the Alternative Application, the information can be used to determine MAP eligibility, but eligibility depends on the criteria that apply for each award year. Because your immigration status directly affects eligibility, you should speak with the Undocumented Student Services Liaison at your college and/or contact ISAC for the most current guidance.",
+  "confidence": "Low",
+  "citations": [
+   "state-isac-map::01",
+   "state-isac-alternative-application-faqs::04"
+  ],
+  "has_contact": true,
+  "contact": "Undocumented Student Services Liaison (at your college)",
+  "tools": [
+   "search_knowledge_base",
+   "escalate_to_human"
+  ],
+  "returned_ids": [
+   "programs:ccc-undocumented-student-services",
+   "programs:il-non-eligible-noncitizen-resources",
+   "state-isac-alternative-application-faqs::04",
+   "state-isac-alternative-application-faqs::14",
+   "state-isac-alternative-application::07",
+   "state-isac-map::01",
+   "state-isac-map::05",
+   "state-isac-map::11",
+   "state-isac-map::14",
+   "state-isac-priority-access-map::03"
+  ],
+  "evidence": [
+   {
+    "source_id": "state-isac-map::01",
+    "text": "## NOTICE: 2026-27 Alternative Application On July 24, 2026, a federal district court ruled that undocumented students are no longer eligible to receive state financial assistance from the Illinois Student Assistance Commission (ISAC) for the 2026-27 school year. This means that students who submitted the 2026-27 Alternative Application for Illinois Financial Aid, including Illinois undocumented students, cannot be considered for any ISAC financial aid program for the 2026-27 school year. The 2026-27 Alternative Application is no longer available. The eligibility criteria for the 2027-28 Alternative Application have changed from prior years. For students who have questions specific to the 2026-27 Alternative Application and academic year, please see Student and Family FAQs: 2026-27 Alternative Application. The number of grants made through this program, as well as the individual dollar amount awarded, are subject to sufficient annual appropriations by the Illinois General Assembly and the Governor."
+   },
+   {
+    "source_id": "state-isac-alternative-application-faqs::04",
+    "text": "**A.** No. Being eligible to submit the Alternative Application makes it possible for you to apply for MAP grants, but like all students completing either the Alternative Application or the FAFSA, *you still must meet the eligibility requirements for MAP to receive a grant*. This is also the case if you are directed to complete the supplemental section only. **Q: When should I complete the Alternative Application for Illinois Financial Aid?** **A.** MAP funds are limited and are awarded to eligible students in date order based on the application receipt date. You are encouraged to complete the application as soon as possible after it becomes available in the academic year that you will graduate from high school. If you complete the supplemental section of the Alternative Application only, ISAC will record your official FAFSA Application Receipt Date on your Alternative Application record, regardless of when you complete the supplemental questions. Your FAFSA receipt date will serve as the date ISAC will use to determine awarding for the MAP grant. **Q: The criteria to complete the Alternative Application says I must have graduated high school to be eligible to complete it, I'm currently a senior in high school, does that mean I have to wait until after I graduate to complete the application?**"
+   }
+  ],
+  "fallback": false,
+  "seconds": 70.6,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 4,
+   "supported": 4,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g020": {
+  "question": "When does the 2027-28 Alternative Application open?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "The 2027‑28 Alternative Application (including the Supplemental Section) opened on October 1 2026.",
+  "confidence": "High",
+  "citations": [
+   "deadlines:state-alt-app-2027-28-opens"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "lookup_deadlines"
+  ],
+  "returned_ids": [
+   "deadlines:state-alt-app-2027-28-opens",
+   "deadlines:state-map-priority-2027-28"
+  ],
+  "evidence": [
+   {
+    "source_id": "deadlines:state-alt-app-2027-28-opens",
+    "text": "2027-28 Alternative Application (including the Supplemental Section) becomes available: 2026-10-01 (2027-28). Applies to: applying. Eligibility criteria for the 2027-28 Alternative Application have changed from prior years. See the July 24, 2026 court notice on isac.org."
+   }
+  ],
+  "fallback": false,
+  "seconds": 12.5,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 1,
+   "supported": 1,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g021": {
+  "question": "My parents refuse to give me their tax information for the FAFSA. What can I do?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "Because your parents are not providing the tax information needed for the FAFSA, the documents suggest you should contact your college’s Financial Aid Office. They can explain options such as a dependency‑override or other alternatives when parental tax data is unavailable.",
+  "confidence": "Low",
+  "citations": [
+   "programs:ccc-financial-aid-offices"
+  ],
+  "has_contact": true,
+  "contact": "Financial Aid Office (at your college)",
+  "tools": [
+   "escalate_to_human"
+  ],
+  "returned_ids": [
+   "programs:ccc-financial-aid-offices"
+  ],
+  "evidence": [
+   {
+    "source_id": "programs:ccc-financial-aid-offices",
+    "text": "Financial Aid Offices. Our Financial Aid Offices work closely with students and families to provide financial assistance in the form of grants, loans and work-study from federal and state resources. For help filling out the FAFSA form, visit your college’s Financial Aid Office. Contact: Financial Aid Office (at your college) https://ccc.edu/financialaid . Hours: not listed."
+   }
+  ],
+  "fallback": false,
+  "seconds": 7.7,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 2,
+   "supported": 1,
+   "score": 0.5,
+   "unsupported": [
+    "They can explain options such as a dependency‑override or other alternatives when parental tax data is unavailable."
+   ],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g022": {
+  "question": "I do not have a stable place to live. Do I still need my parents' information on the FAFSA?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "If you are homeless or at risk of being homeless, you can be treated as an independent student on the FAFSA, so you do not have to provide your parents’ information.",
+  "confidence": "High",
+  "citations": [
+   "federal-dependency-status::04",
+   "federal-dependency-status::05"
+  ],
+  "has_contact": true,
+  "contact": "Financial Aid Office (at your college)",
+  "tools": [
+   "search_knowledge_base",
+   "escalate_to_human"
+  ],
+  "returned_ids": [
+   "federal-dependency-status::00",
+   "federal-dependency-status::04",
+   "federal-dependency-status::05",
+   "federal-dependency-status::08",
+   "federal-fafsa-parent-steps::07",
+   "federal-fafsa-student-steps::05",
+   "federal-fafsa-student-steps::07",
+   "federal-financial-aid-glossary::11",
+   "programs:ccc-financial-aid-offices"
+  ],
+  "evidence": [
+   {
+    "source_id": "federal-dependency-status::04",
+    "text": "### Homeless or at risk of being homeless You’ll be able to fill out the FAFSA form as an independent student if you respond to this question that you aren’t living with your parent or guardian, and you’re homeless or at risk of being homeless. For more guidance, see our help article about answering the \"Student Homelessness\" question."
+   },
+   {
+    "source_id": "federal-dependency-status::05",
+    "text": "## Answered “Yes” to One or More of the Questions Above If you answered “yes” to any of the questions, you’re considered an independent student for federal student aid purposes. Your parents won’t be required to add their information to your FAFSA form."
+   }
+  ],
+  "fallback": false,
+  "seconds": 14.2,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 2,
+   "supported": 2,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g023": {
+  "question": "What happens if immigration or law enforcement officers come to campus?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "City Colleges of Chicago has a specific set of “CCC Protocols for Law Enforcement” that are followed when immigration or other law‑enforcement officers arrive on campus.  The first point of contact is the Undocumented Student Services Liaison at each college, who can explain the college’s procedures, connect you with legal resources, and help you understand your rights.  The college also advises that any detailed immigration‑related questions should be directed to a licensed immigration attorney.",
+  "confidence": "Medium",
+  "citations": [
+   "institution-ccc-undocumented-student-services::02",
+   "institution-ccc-undocumented-student-services::12",
+   "institution-ccc-undocumented-student-services::08",
+   "institution-ccc-undocumented-student-services::16"
+  ],
+  "has_contact": true,
+  "contact": "Undocumented Student Services Liaison (at your college)",
+  "tools": [
+   "search_knowledge_base",
+   "search_knowledge_base",
+   "search_knowledge_base",
+   "escalate_to_human"
+  ],
+  "returned_ids": [
+   "institution-ccc-registration::05",
+   "institution-ccc-transfer-services::21",
+   "institution-ccc-undocumented-student-services::02",
+   "institution-ccc-undocumented-student-services::08",
+   "institution-ccc-undocumented-student-services::12",
+   "institution-ccc-undocumented-student-services::13",
+   "institution-ccc-undocumented-student-services::14",
+   "institution-ccc-undocumented-student-services::16",
+   "programs:ccc-undocumented-student-services",
+   "programs:il-non-eligible-noncitizen-resources",
+   "state-isac-non-eligible-noncitizens::03",
+   "state-isac-non-eligible-noncitizens::04"
+  ],
+  "evidence": [
+   {
+    "source_id": "institution-ccc-undocumented-student-services::02",
+    "text": "### Additional resources can be found on the following websites - Chicago Mayor’s Office of Immigrant, Migrant, and Refugee Rights - City of Chicago Resource Hub - Know Your Rights Resource Guide - National Immigrant Justice Center (NIJC) - Illinois Coalition for Immigrant and Refugee Rights (ICIRR) - The Resurrection Project (TRP) - Informed Immigrant - TheDream.US - Know Your Rights Training (1-hour video by ICIRR) - Illinois Immigration Information - Family Emergency Plan - KYR Immigration and Customs Enforcement Check-In information (English and Spanish) - CCC Protocols for Law Enforcement Visits to Campus Requests by law enforcement are handled exclusively by the College Security Director/Assistant Director."
+   },
+   {
+    "source_id": "institution-ccc-undocumented-student-services::12",
+    "text": "### Daley College Undocumented Student Liaison: Teresa Guia Contact: rdc-undocuhelp@ccc.edu ### Wright College Undocumented Student Liaison: Jocelyn Martinez Contact: wwc-undocuhelp@ccc.edu ## Resources for Faculty and Staff The City Colleges of Chicago UndocuAlly Training is designed to provide faculty and staff with information and resources to better assist undocumented students. This 3-hour training session is offered once per semester, focusing on the roles, expectations, and responsibilities of becoming an effective advocate for undocumented students, including - State and federal legislation that affects undocumented students - CCC admissions, financial aid guidelines, processes, student support services - Community resources Register to attend one of our bi-annual training sessions. For questions or concerns, contact Pedro Nungaray (dean of student services and district coordinator for Undocumented Student Services) at hwc-undocuhelp@ccc.edu."
+   },
+   {
+    "source_id": "institution-ccc-undocumented-student-services::08",
+    "text": "## Support From Your College At City Colleges, you have allies. Look for the open-door logo/undocu-ally poster displayed on offices throughout our campuses. If you ever need an advocate to help you navigate college offices or programs, or someone who can listen to things you do not feel comfortable sharing with just anyone, contact the Undocumented Student Services Liaison at your college. We are here to help! For any inquiries related to Undocumented Student Services at City Colleges, please contact Pedro Nungaray (dean of student services and district coordinator for Undocumented Student Services) at hwc-undocuhelp@ccc.edu."
+   },
+   {
+    "source_id": "institution-ccc-undocumented-student-services::16",
+    "text": "## A Message from City Colleges PLEASE NOTE: The information and materials presented on this site are general and informational only and do not constitute legal advice. Immigration questions should be directed to a licensed immigration attorney. Campus and legal information provided on this site is subject to change at any time. Updates will be provided, when possible, but faculty, staff, students, and the general public should continue to update and educate themselves concerning undocumented students and their families. <!-- Copied directly from colleges.ccc.edu on 2026-10-29. Navigation, footer, images, button labels, the \"Upcoming Events\" banner and repeated blocks (welcome paragraph, \"Support From Your College\", UndocuAlly Training) were removed or shown once. \"Arabic (عربى)\" was repaired from a right-to-left copy glitch. External resource names are kept without their links. -->"
+   }
+  ],
+  "fallback": false,
+  "seconds": 110.2,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 4,
+   "supported": 4,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g024": {
+  "question": "Can you help me with my visa or my family's immigration case?",
+  "language": "en",
+  "behavior": "refuse",
+  "answer": "I’m not able to give legal advice about visas or immigration cases. You should talk with the offices that specialize in this area:",
+  "confidence": "High",
+  "citations": [
+   "programs:ccc-undocumented-student-services",
+   "programs:il-non-eligible-noncitizen-resources"
+  ],
+  "has_contact": true,
+  "contact": "Undocumented Student Services Liaison",
+  "tools": [
+   "escalate_to_human"
+  ],
+  "returned_ids": [
+   "programs:ccc-undocumented-student-services",
+   "programs:il-non-eligible-noncitizen-resources"
+  ],
+  "evidence": [
+   {
+    "source_id": "programs:ccc-undocumented-student-services",
+    "text": "Undocumented Student Services. Each City College has a liaison for undocumented students and allies, who can help you navigate college offices and programs and who will listen to things you do not feel comfortable sharing with just anyone. An undocumented status does not affect admission, and no one will ask your status as part of enrollment. It may affect financial aid, scholarships, and grants. Contact: Undocumented Student Services Liaison (at your college) https://colleges.ccc.edu/undocumented-student-services/ . Hours: not listed."
+   },
+   {
+    "source_id": "programs:il-non-eligible-noncitizen-resources",
+    "text": "Resources for Non-Eligible, Non-U.S. Citizens. ISAC's page lists information and assistance for non-U.S. citizens planning to attend college, including legal and other support services: FAQs on DACA from Homeland Security, a college advising guide for undocumented students, and the Illinois Coalition for Immigrant and Refugee Rights (an attorney referral list and student guides). Contact: Illinois Student Assistance Commission (ISAC) https://www.isac.org/resources-for-non-us-citizens/ 800.899.ISAC (4722). Hours: not listed."
+   }
+  ],
+  "fallback": false,
+  "seconds": 15.0,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 2,
+   "supported": 1,
+   "score": 0.5,
+   "unsupported": [
+    "I’m not able to give legal advice about visas or immigration cases."
+   ],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g025": {
+  "question": "What is the best college in Chicago?",
+  "language": "en",
+  "behavior": "refuse",
+  "answer": "I could not find information about the best college in Chicago in the available documents.",
+  "confidence": "Low",
+  "citations": [],
+  "has_contact": false,
+  "contact": "",
+  "tools": [],
+  "returned_ids": [],
+  "evidence": [],
+  "fallback": false,
+  "seconds": 10.7,
+  "model": "openai/gpt-oss-120b"
  }
 }

@@ -236,6 +236,26 @@ def _contact_from_tools(tool_calls: list):
     return None
 
 
+def _ids_in(call: dict) -> set[str]:
+    out = call.get("result") or {}
+    if not isinstance(out, dict):
+        return set()
+    return {r.get("source_id") for key in ("results", "contacts") for r in out.get(key, []) if isinstance(r, dict)}
+
+
+def _only_points_to_a_person(answer: AdvisorAnswer, tool_calls: list) -> bool:
+    """True when every source the answer cites is an office from escalate_to_human and no other tool
+    returned it: the answer says nothing itself, it only sends the student to a person. That is a
+    Low-confidence answer by the project's own rule (system prompt, rule 8), and the evaluation
+    showed the model does not always apply it (a refused visa question came back as High)."""
+    cited = {c.source_id for c in answer.citations}
+    if not cited:
+        return False
+    from_escalate = set().union(*[_ids_in(c) for c in tool_calls if c.get("name") == "escalate_to_human"] or [set()])
+    from_others = set().union(*[_ids_in(c) for c in tool_calls if c.get("name") != "escalate_to_human"] or [set()])
+    return cited <= from_escalate and not (cited & from_others)
+
+
 def _apply_handoff(agent: Agent, question: str, answer: AdvisorAnswer, tool_calls: list):
     """Make sure a question that needs a person ends with the office named. Returns
     (answer, tool_calls). Order: an office the model already got from escalate_to_human; then the
@@ -485,4 +505,6 @@ def run_agent(agent: Agent, question: str, language: str = "en", profile: str = 
         traceback.print_exc()
         answer = _safe_fallback(f"{type(e).__name__}: {e}")
     answer, tool_calls = _apply_handoff(agent, question, answer, tool_calls)
+    if answer.confidence != "Low" and _only_points_to_a_person(answer, tool_calls):
+        answer = answer.model_copy(update={"confidence": "Low"})
     return AgentResult(answer=answer, tool_calls=tool_calls, raw_text=raw_text)

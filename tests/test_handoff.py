@@ -106,3 +106,36 @@ def test_the_schema_accepts_and_defaults_handoff_topic():
     assert AdvisorAnswer(answer="a", confidence="Low").handoff_topic == ""
     assert AdvisorAnswer(answer="a", confidence="Low", handoff_topic="wellness").handoff_topic == "wellness"
     AdvisorAnswer(answer="a", confidence="High", citations=[Citation(source_id="x::01", label="x")])
+
+
+def _escalate_trace(topic="immigration"):
+    out = {"topic": topic, "contacts": [{"source_id": "programs:ccc-undocumented-student-services",
+           "contact_office": "Liaison", "contact_url": "", "contact_phone": ""}]}
+    return [FakeMsg("ai", "", tool_calls=[{"id": "1", "name": "escalate_to_human", "args": {"topic": topic}}]),
+            FakeMsg("tool", "t", tool_call_id="1", name="escalate_to_human", artifact=out),
+            FakeMsg("ai", "draft")]
+
+
+def test_an_answer_that_only_points_to_an_office_is_low_confidence():
+    ans = _answer(confidence="High", citations=[Citation(source_id="programs:ccc-undocumented-student-services",
+                                                         label="Liaison")])
+    r = _run("Can you help with my visa?", ans, _escalate_trace())
+    assert r.answer.confidence == "Low"
+
+
+def test_an_answer_that_also_cites_a_passage_keeps_its_confidence():
+    ans = _answer(confidence="High", citations=[
+        Citation(source_id="programs:ccc-undocumented-student-services", label="Liaison"),
+        Citation(source_id="institution-ccc-admissions::02", label="Admissions")])
+    r = _run("q", ans, _escalate_trace())
+    assert r.answer.confidence == "High"
+
+
+def test_a_cited_office_that_another_tool_also_returned_keeps_its_confidence():
+    out = {"results": [{"source_id": "programs:ccc-undocumented-student-services"}]}
+    trace = _escalate_trace()[:2] + [
+        FakeMsg("ai", "", tool_calls=[{"id": "2", "name": "match_programs", "args": {}}]),
+        FakeMsg("tool", "t", tool_call_id="2", name="match_programs", artifact=out), FakeMsg("ai", "draft")]
+    ans = _answer(confidence="High", citations=[Citation(source_id="programs:ccc-undocumented-student-services",
+                                                         label="Liaison")])
+    assert _run("q", ans, trace).answer.confidence == "High"
