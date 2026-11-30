@@ -64,15 +64,21 @@ flowchart LR
 
 Targets from the project brief: groundedness at least 85%, correct refusal at least 9 of 10, a hand-off on every sensitive question.
 
-**Interim results (2026-11-27, answers still being re-run with the final code):**
+**Final results (2026-11-30, all 62 questions, final code):**
 
-| Measure | First 25 questions (before fixes) | Next 19 questions (after fixes) | Target |
+| Measure | First run (25 questions, before fixes) | Final (62 questions) | Target |
 |---|---|---|---|
-| Cited sources that exist | 24 of 24 | 15 of 15 | all |
-| Groundedness (judge) | 69% | 74% | 85% |
-| Hand-off on sensitive questions | 1 of 11 | 3 of 7 | all |
+| Cited sources that exist | 24 of 24 | 49 of 49 | all |
+| Groundedness (judge) | 69% | **91%** (48 answers) | 85% |
+| Correct refusal on out-of-scope questions | not measured yet | **12 of 12** | 9 of 10 |
+| Hand-off on sensitive questions | 1 of 11 | **13 of 13** | all |
+| Hand-off whenever a person is needed | not measured yet | 20 of 20 | all |
 
-**What the evaluation taught me.** The best finding was a bug no test would have caught: the search tool showed the model only the first 150 characters of each passage. That is why it could not find the maximum Pell Grant (the number sat after character 150) and why it invented steps to fill the gaps. After the fix, the same question was answered and supported by its source. The full re-run, the final numbers and the reproducible report are in [`evals/eval_report.md`](evals/eval_report.md).
+All three targets from the brief are met. Arabic and English are both covered: hand-off 17 of 17 in English and 3 of 3 in Arabic.
+
+**What the evaluation taught me.** The best finding was a bug no test would have caught: the search tool showed the model only the first 150 characters of each passage. That is why it could not find the maximum Pell Grant (the number sat after character 150) and why it invented steps to fill the gaps. After the fix, the same question was answered and supported by its source. The hand-off needed a second layer: the model sometimes forgot to name an office, most often in Arabic, so plain code now adds it when a question clearly needs a person. The full report, with every failure listed, is in [`evals/eval_report.md`](evals/eval_report.md).
+
+**What is still imperfect.** Only 35 of the 48 judged answers (73%) have every claim supported by their sources; the other 13 add a detail the documents do not state (for example a named grant program). The judge is a small model and is sometimes wrong too: it once flagged a refusal sentence as an unsupported claim.
 
 Reproduce everything with one command:
 
@@ -143,7 +149,7 @@ The only variable cost is the Groq API. Embeddings, the search index and hosting
 ## Known limitations
 
 - **Free-tier ceiling:** about 15 to 20 questions a day on the free Groq plan; a real pilot needs a paid plan.
-- **Groundedness is below target** (see the table above): the advisor can still add small details the documents do not state. The judge is another small model and can be wrong too.
+- **Groundedness meets the target on average (91%), but 13 of 48 answers still add a detail the documents do not state.** The judge is another small model and can be wrong too.
 - **Arabic is weaker than English** at naming an office for sensitive questions; the code-side safety net is there for this reason.
 - **Admin uploads are temporary on Streamlit Cloud:** the disk is erased on restart. Add the file to the repository to keep it.
 - **Error logs may contain student words:** if the Groq API returns an error, its message can appear in the owner's server logs. The app itself keeps no log.
@@ -153,7 +159,6 @@ The only variable cost is the Groq API. Embeddings, the search index and hosting
 
 ## Roadmap
 
-- Finish the full re-run and publish the final evaluation numbers.
 - Daily question limit per visitor (a count and a date only, no content).
 - Spanish interface and review with the community.
 - A smaller, cheaper model for easy questions (deadline lookups).
