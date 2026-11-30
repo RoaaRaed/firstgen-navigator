@@ -256,10 +256,19 @@ def _only_points_to_a_person(answer: AdvisorAnswer, tool_calls: list) -> bool:
     return cited <= from_escalate and not (cited & from_others)
 
 
+_DOCUMENT_TOOLS = {"search_knowledge_base", "lookup_deadlines", "match_programs"}
+
+
+def _searched_the_documents(tool_calls: list) -> bool:
+    """True when the model looked in the documents, deadlines or programs for this question."""
+    return any(c.get("name") in _DOCUMENT_TOOLS for c in tool_calls)
+
+
 def _apply_handoff(agent: Agent, question: str, answer: AdvisorAnswer, tool_calls: list):
     """Make sure a question that needs a person ends with the office named. Returns
     (answer, tool_calls). Order: an office the model already got from escalate_to_human; then the
-    topic the model named in handoff_topic; then the keyword safety net (core/handoff.py).
+    topic the model named in handoff_topic; then the keyword safety net (core/handoff.py); then,
+    for a Low-confidence answer after the documents were searched ("not found"), the default office.
     When the code does the lookup it adds the call to tool_calls, so the office's source id counts
     as returned by a tool (the citation checks and the evaluation read that list)."""
     if answer.human_contact is not None:
@@ -267,6 +276,9 @@ def _apply_handoff(agent: Agent, question: str, answer: AdvisorAnswer, tool_call
     contact = _contact_from_tools(tool_calls)
     if contact is None and agent.ctx is not None:
         topic = (answer.handoff_topic or "").strip() or topic_for_question(question)
+        if not topic and answer.confidence == "Low" and _searched_the_documents(tool_calls):
+            # "Not found" is not a dead end: name who to ask (the institution's default office).
+            topic = agent.ctx.handoffs.get("default", "academic")
         if topic:
             out = _escalate_to_human(agent.ctx, topic)
             added = {"name": "escalate_to_human", "args": {"topic": topic, "added_by": "code"}, "result": out}

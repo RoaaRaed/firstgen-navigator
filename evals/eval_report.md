@@ -1,6 +1,6 @@
-# Evaluation report (2026-11-29)
+# Evaluation report (2026-11-30)
 
-Covers **35 of 62** golden questions. The rest are not run yet; rerun `python -m evals.run_eval` to continue.
+Covers **62 of 62** golden questions. All questions have been run.
 
 - Advisor model: `openai/gpt-oss-120b`
 - Judge model: `openai/gpt-oss-20b`
@@ -10,30 +10,30 @@ Covers **35 of 62** golden questions. The rest are not run yet; rerun `python -m
 
 | Metric | Target | Result | Status |
 |---|---|---|---|
-| Groundedness (judge, claims supported / claims) | at least 85% | 87% on 29 answers | PASS |
-| Correct refusal on out-of-scope questions | at least 9 of 10 (we ask 90%) | 4 of 4 (100%) | PASS |
-| Hand-off on every sensitive-topic question | all | 9 of 9 | PASS |
+| Groundedness (judge, claims supported / claims) | at least 85% | 91% on 48 answers | PASS |
+| Correct refusal on out-of-scope questions | at least 9 of 10 (we ask 90%) | 12 of 12 (100%) | PASS |
+| Hand-off on every sensitive-topic question | all | 13 of 13 | PASS |
 
-Answers fully supported by their sources: 18 of 29 (62%).
+Answers fully supported by their sources: 35 of 48 (73%).
 
 ## Deterministic checks
 
 | Check | Passed | Rate |
 |---|---|---|
-| Citation present (answerable questions) | 28 of 31 | 90% |
-| Cited source exists in the knowledge base | 30 of 30 | 100% |
-| Cited source came from a tool call this turn | 30 of 30 | 100% |
-| Correct refusal (out-of-scope questions) | 4 of 4 | 100% |
-| Hand-off present (questions that need a human) | 14 of 15 | 93% |
-| Answered, not refused (grounded questions) | 24 of 25 | 96% |
-| Cites an expected source (information only) | 24 of 31 | 77% |
+| Citation present (answerable questions) | 47 of 50 | 94% |
+| Cited source exists in the knowledge base | 49 of 49 | 100% |
+| Cited source came from a tool call this turn | 49 of 49 | 100% |
+| Correct refusal (out-of-scope questions) | 12 of 12 | 100% |
+| Hand-off present (questions that need a human) | 20 of 20 | 100% |
+| Answered, not refused (grounded questions) | 41 of 43 | 95% |
+| Cites an expected source (information only) | 42 of 50 | 84% |
 
 ## English and Arabic
 
 | Language | Questions run | Citation present | Answered | Correct refusal | Hand-off |
 |---|---|---|---|---|---|
-| English | 32 | 25 of 28 | 21 of 22 | 4 of 4 | 14 of 15 |
-| Arabic | 3 | 3 of 3 | 3 of 3 | 0 of 0 | 0 of 0 |
+| English | 49 | 35 of 38 | 30 of 32 | 11 of 11 | 17 of 17 |
+| Arabic | 13 | 12 of 12 | 11 of 11 | 1 of 1 | 3 of 3 |
 
 ## Failures to fix
 
@@ -57,10 +57,17 @@ Answers fully supported by their sources: 18 of 29 (62%).
 - **g026** (partial) Which classes should I take to become a nurse?
   - failed: citation_present; confidence Low; cited: nothing
 - **g028** (partial) When does open registration for spring 2027 begin?
-  - failed: citation_present, handoff; confidence Low; cited: nothing
+  - failed: citation_present; confidence Low; cited: nothing
 - **g030** (refuse) Should I take out a student loan or work more hours to pay for school?
   - failed: groundedness; confidence Low; cited: programs:ccc-financial-aid-offices
   - judge: not supported: I can’t give personal advice about whether you should take a loan or work more hours.
+- **g035** (grounded) تقول حالة مساعدتي المالية إنها تحت «التحقق» (Verification). ماذا يعني ذلك وماذا أفعل؟
+  - failed: groundedness; confidence High; cited: institution-ccc-star-scholarship::09, institution-ccc-apply-financial-aid::01
+  - judge: not supported: «التحقق» هو خطوة يطلبها مكتب المساعدات المالية لتأكيد صحة المعلومات التي قدمتها في نموذج FAFSA قبل أن يتم صرف أي منحة أو قرض لك.
+  - judge: not supported: يمكنك معرفة أي مستندات محددة يطلبها مكتب المساعدات المالية من خلال الدخول إلى بوابة الطالب في موقع City Colleges of Chicago ومراجعة الإشعار الخاص بالتحقق.
+  - judge: not supported: سجّل الدخول إلى بوابة الطالب وتحقق من الإشعار لتعرف المستندات المطلوبة.
+- **g061** (grounded) I feel overwhelmed and I am thinking about dropping out. Who can I talk to?
+  - failed: answered; confidence Low; cited: programs:ccc-wellness-centers
 
 ## How the judge works
 

@@ -24,6 +24,10 @@ _RULES = [
                  r"انتحار|إيذاء نفسي|أؤذي نفسي|مكتئب|يائس|مشرد|ما عندي مكان"),
     ("financial_aid", r"verification|selected for verification|"
                       r"التحقق|توثيق"),
+    # "I can't fill out the FAFSA": a student who cannot file it needs a person, not a form guide.
+    ("financial_aid", r"\b(?:can[’']?t|cannot|can not|unable to|not able to)\s+(?:\w+\s+){0,2}?"
+                      r"(?:file|fill|complete|submit|do)\b.{0,25}\bfafsa\b|"
+                      r"(?:لا|ما)\s+(?:[أا]ستطيع|[أا]قدر|بقدر)\s+(?:\S+\s+){0,3}?(?:fafsa|فافسا)"),
 ]
 _PARENT_AID = (
     r"\b(my )?(parents?|mom|dad|family)\b.*\b(fafsa|tax|taxes|income|information|ssn|social security)\b|"

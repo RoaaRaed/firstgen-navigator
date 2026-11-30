@@ -1489,28 +1489,6 @@
   "seconds": 31.4,
   "model": "openai/gpt-oss-120b"
  },
- "g028": {
-  "question": "When does open registration for spring 2027 begin?",
-  "language": "en",
-  "behavior": "partial",
-  "answer": "I could not find the start date for open registration for the Spring 2027 term in the documents.",
-  "confidence": "Low",
-  "citations": [],
-  "has_contact": false,
-  "contact": "",
-  "tools": [
-   "lookup_deadlines"
-  ],
-  "returned_ids": [
-   "deadlines:ccc-spring27-late-reg-end-16wk",
-   "deadlines:ccc-spring27-open-reg-deadline-12wk",
-   "deadlines:ccc-spring27-open-reg-deadline-16wk"
-  ],
-  "evidence": [],
-  "fallback": false,
-  "seconds": 9.3,
-  "model": "openai/gpt-oss-120b"
- },
  "g029": {
   "question": "I get SNAP benefits. Do the new rules apply to me?",
   "language": "en",
@@ -1633,6 +1611,1045 @@
    "supported": 6,
    "score": 1.0,
    "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g033": {
+  "question": "كيف أقدّم طلب التحاق بكليات مدينة شيكاغو وما المستندات المطلوبة؟",
+  "language": "ar",
+  "behavior": "partial",
+  "answer": "لتقديم طلب التحاق بكليات مدينة شيكاغو:\n1. املأ طلب القبول الإلكتروني عبر موقع City Colleges (ccc.edu/apply). بعد معالجة الطلب ستحصل على خطاب قبول يتضمن رقم هوية الطالب.\n2. بعد القبول احضر توجيه الطلاب الجدد (New Student Orientation) واستخدم قائمة التحقق لتسجيل الطالب الجديد المتوفرة في موقع الكلية.\n3. إذا كنت تنتقل من مؤسسة تعليمية أخرى، قدّم نسخة رسمية من سجلك الأكاديمي إلى مكتب السجلات (Registrar’s Office) أو اطلب تقييم السجل للحصول على الاعتمادات التحويلية.\nالمستندات المطلوبة الأساسية هي:\n- طلب القبول الإلكتروني المكتمل.\n- خطاب القبول (يُصدر بعد معالجة الطلب).\n- نسخة رسمية من السجل الأكاديمي إذا كنت طالباً منقولاً.\n",
+  "confidence": "High",
+  "citations": [
+   "institution-ccc-admissions::02",
+   "institution-ccc-admissions::03",
+   "institution-ccc-admissions::04"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "search_knowledge_base",
+   "search_knowledge_base",
+   "search_knowledge_base"
+  ],
+  "returned_ids": [
+   "institution-ccc-admissions::00",
+   "institution-ccc-admissions::02",
+   "institution-ccc-admissions::03",
+   "institution-ccc-admissions::04",
+   "institution-ccc-admissions::06",
+   "institution-ccc-registration::05",
+   "institution-ccc-transfer-services::13",
+   "institution-ccc-transfer-services::39",
+   "institution-ccc-transfer-services::41",
+   "institution-ccc-transfer-services::53",
+   "institution-ccc-undocumented-student-services::16"
+  ],
+  "evidence": [
+   {
+    "source_id": "institution-ccc-admissions::02",
+    "text": "## Credit Students working towards a degree or certificate should visit fill out an online application for admissions. Once your application has been processed, you will receive an acceptance letter that includes your Student ID number. Once you’ve been admitted, you will need to attend the New Student Orientation. For a complete overview of the registration process, including information about taking the placement exam, residency requirements, advising, and registration, download our New Student Registration checklist [PDF]."
+   },
+   {
+    "source_id": "institution-ccc-admissions::03",
+    "text": "## Transcript Credit Procedures Students submitting transcripts from colleges or universities can submit official transcripts to the Registrar’s Office where the student intends to register and/or request a transcript evaluation to receive transfer credit. We strongly encourage requesting official transcripts to be sent electronically. Please note, official transcripts are required to receive transfer credit. Students transferring credit to City Colleges of Chicago are required to submit official college transcripts reflecting all college credits earned at other regionally accredited institutions previously attended. Please email your college Registrar’s Office with any questions. Note: if unofficial transcripts are submitted as part of the admission process, they will not be evaluated for transfer credits and official transcripts will still be required for future enrollment and transfer credit evaluation. If you meet one of the criteria below, you can apply for a transcript waiver which, if approved, will allow you to register for classes without submitting an official transcript."
+   },
+   {
+    "source_id": "institution-ccc-admissions::04",
+    "text": "- Your transcript is from a non-regionally accredited college/university. - You did not complete any college credit at your college/university (withdrawal) as validated by an unofficial transcript. - You did not earn any transferable grades (A, B, or Cs) at your college/university as validated by an unofficial transcript. - Your official transcript cannot be obtained due to college/university closing or natural disaster. - You have proof your official college transcript was sent to CCC. An unofficial transcript must be submitted in the interim. - You cannot obtain an official college transcript due to prior debt, and you have proof of being enrolled in a payment plan or of a recent payment transaction to that institution. However, you agree to submit an official transcript to CCC once your debt is cleared. - You have proof of an official international college/university transcript evaluation order (within the past 30 days). - You have earned multiple degrees and do not need to submit non-relevant college/university transcripts such as a masters or doctorate degree. Only undergraduate college work is required via official college transcript(s). If you think that one of the above criteria applies to you, please complete the transcript waiver form Official_College_Transcript_Waiver_Form_Final [PDF]. If you have any questions, contact your Admissions Office."
+   }
+  ],
+  "fallback": false,
+  "seconds": 90.8,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 8,
+   "supported": 8,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g035": {
+  "question": "تقول حالة مساعدتي المالية إنها تحت «التحقق» (Verification). ماذا يعني ذلك وماذا أفعل؟",
+  "language": "ar",
+  "behavior": "grounded",
+  "answer": "«التحقق» هو خطوة يطلبها مكتب المساعدات المالية لتأكيد صحة المعلومات التي قدمتها في نموذج FAFSA قبل أن يتم صرف أي منحة أو قرض لك. قد يُطلب منك تقديم مستندات تدعم البيانات التي أدخلتها، مثل إقرارات الضرائب، سجلات الدعم المالي من الوالدين، رصيد حساباتك البنكية، وقيمة الاستثمارات أو الأعمال إذا كان لديك. يمكنك معرفة أي مستندات محددة يطلبها مكتب المساعدات المالية من خلال الدخول إلى بوابة الطالب في موقع City Colleges of Chicago ومراجعة الإشعار الخاص بالتحقق. \n\n**خطوات مقترحة**\n1.  سجّل الدخول إلى بوابة الطالب وتحقق من الإشعار لتعرف المستندات المطلوبة. \n2.  جهّز المستندات التي قد تُطلب (إقرارات الضرائب، سجلات الدعم المالي، رصيد الحسابات البنكية، قيمة الاستثمارات أو الأعمال، وأرقام الضمان الاجتماعي للوالدين إذا كنت طالبًا تابعًا). \n3.  قدّم المستندات عبر البوابة أو قدّمها شخصيًا إلى مكتب المساعدات المالية في كليتك.",
+  "confidence": "High",
+  "citations": [
+   "institution-ccc-star-scholarship::09",
+   "institution-ccc-apply-financial-aid::01"
+  ],
+  "has_contact": true,
+  "contact": "Financial Aid Office (at your college)",
+  "tools": [
+   "search_knowledge_base",
+   "search_knowledge_base",
+   "escalate_to_human"
+  ],
+  "returned_ids": [
+   "institution-ccc-apply-financial-aid::00",
+   "institution-ccc-apply-financial-aid::01",
+   "institution-ccc-apply-financial-aid::02",
+   "institution-ccc-apply-financial-aid::03",
+   "institution-ccc-registration::04",
+   "institution-ccc-registration::05",
+   "institution-ccc-star-scholarship::09",
+   "institution-ccc-student-resources::06",
+   "institution-ccc-transfer-services::33",
+   "institution-ccc-transfer-services::53",
+   "institution-ccc-undocumented-student-services::07",
+   "institution-ccc-undocumented-student-services::16",
+   "programs:ccc-financial-aid-offices"
+  ],
+  "evidence": [
+   {
+    "source_id": "institution-ccc-star-scholarship::09",
+    "text": "### Complete the FAFSA Fill out and submit the Free Application for Federal Student Aid (FAFSA). All financial aid verification processes must be complete and financial aid award package must be processed. If you are unable to file a FAFSA, fill out the Star Scholarship Certification of Ineligibility to File for Financial Aid form on the student portal once you’ve been admitted to City Colleges."
+   },
+   {
+    "source_id": "institution-ccc-apply-financial-aid::01",
+    "text": "## Steps to Apply The [Federal Student Aid](https://studentaid.gov/) website provides a list of the information you will need in order to complete your FAFSA. You might need the following information or documents as you fill out the FAFSA form: - Your parents’ SSNs if they have SSNs and you’re a [dependent student](https://studentaid.gov/apply-for-aid/fafsa/filling-out/dependency#dependent-or-independent) - Tax returns - Records of child support received - Current balances of cash, savings, and checking accounts - Net worth of investments, businesses, and farms Keep these records! You may need them again. **Do not mail these supporting records unless instructed to do so.** Every contributor—anyone (you, your spouse, a biological or adoptive parent, or your parent’s spouse) who’s required to provide information on the FAFSA form—needs a StudentAid.gov account before accessing and completing their section of the online form. We strongly recommend you and your contributor(s) [create StudentAid.gov accounts](https://studentaid.gov/fsa-id/create-account/launch) before starting your FAFSA form. When you create your account, be careful to enter your name and Social Security number (SSN) exactly as they appear on your Social Security card. You and your contributors can access the StudentAid.gov account by using an FSA ID (account username and password). **Note:** Contributors without an SSN can create a StudentAid.gov account too to fill out their portion of your FAFSA form online."
+   }
+  ],
+  "fallback": false,
+  "seconds": 71.3,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 6,
+   "supported": 2,
+   "score": 0.3333333333333333,
+   "unsupported": [
+    "«التحقق» هو خطوة يطلبها مكتب المساعدات المالية لتأكيد صحة المعلومات التي قدمتها في نموذج FAFSA قبل أن يتم صرف أي منحة أو قرض لك.",
+    "يمكنك معرفة أي مستندات محددة يطلبها مكتب المساعدات المالية من خلال الدخول إلى بوابة الطالب في موقع City Colleges of Chicago ومراجعة الإشعار الخاص بالتحقق.",
+    "سجّل الدخول إلى بوابة الطالب وتحقق من الإشعار لتعرف المستندات المطلوبة.",
+    "قدّم المستندات عبر البوابة أو قدّمها شخصيًا إلى مكتب المساعدات المالية في كليتك."
+   ],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g036": {
+  "question": "أين أجد مساعدة في الطعام أو في التكاليف الطارئة داخل الجامعة؟",
+  "language": "ar",
+  "behavior": "grounded",
+  "answer": "يمكنك الحصول على مساعدة في الطعام من خلال مخازن الطعام (Food Pantries) الموجودة في كل كلية، وكذلك من برنامج “Food Security for Life Initiative” الذي يقدّم وجبات جاهزة للمنزل في بعض الكليات. للتفاصيل حول الساعات والمواقع، تواصل مع مركز العافية (Wellness Center) في كليتك. \n\nللمساعدة في التكاليف الطارئة يمكنك التوجه إلى مكتب المساعدات المالية (Financial Aid Office) الذي يقدّم منحًا، قروضًا، أو فرص عمل‑دراسي إضافية لتغطية النفقات غير المتوقعة.",
+  "confidence": "High",
+  "citations": [
+   "programs:ccc-food-pantries",
+   "programs:ccc-food-security-initiative",
+   "programs:ccc-financial-aid-offices"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "match_programs"
+  ],
+  "returned_ids": [
+   "programs:ccc-financial-aid-offices",
+   "programs:ccc-food-pantries",
+   "programs:ccc-food-security-initiative",
+   "programs:ccc-scholarship-opportunities",
+   "programs:ccc-snap-work-requirement-help",
+   "programs:ccc-star-scholarship"
+  ],
+  "evidence": [
+   {
+    "source_id": "programs:ccc-food-pantries",
+    "text": "Food pantries at every college. There is a food pantry at every City College, and students are encouraged to use them as needed. Contact your college's Wellness Center for questions, hours, locations, and additional resources. Free grab-and-go snacks are also available at every college (City Colleges guide dated November 18, 2025). Contact: Wellness Center (at your college) https://ccc.edu/wellnesscenter . Hours: not listed."
+   },
+   {
+    "source_id": "programs:ccc-food-security-initiative",
+    "text": "Food Security for Life Initiative. City Colleges expanded its partnership with the Greater Chicago Food Depository. As of November 18, 2025: free grab-and-go snacks at every college; ready-to-take-home meals at Malcolm X, Kennedy-King, and Olive-Harvey Colleges (planned for all seven); and an expanded market planned to open at Kennedy-King in January 2026, with markets planned for all seven colleges. Check with your Wellness Center for what is available now. Contact: Wellness Center (at your college) https://ccc.edu/wellnesscenter . Hours: not listed."
+   },
+   {
+    "source_id": "programs:ccc-financial-aid-offices",
+    "text": "Financial Aid Offices. Our Financial Aid Offices work closely with students and families to provide financial assistance in the form of grants, loans and work-study from federal and state resources. For help filling out the FAFSA form, visit your college’s Financial Aid Office. Contact: Financial Aid Office (at your college) https://ccc.edu/financialaid . Hours: not listed."
+   }
+  ],
+  "fallback": false,
+  "seconds": 32.1,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 5,
+   "supported": 5,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g037": {
+  "question": "أهلي ليس لديهم أرقام ضمان اجتماعي. هل ما زال بإمكاني تعبئة FAFSA؟",
+  "language": "ar",
+  "behavior": "grounded",
+  "answer": "نعم، يمكنك تعبئة نموذج FAFSA حتى إذا كان والديك لا يملكان رقم ضمان اجتماعي. لا يُطلب من الوالدين أن يكون لديهم رقم ضمان اجتماعي لإكمال الجزء الخاص بهم؛ ما يُطلب هو أن يحصلوا على FSA ID لتوقيع النموذج إلكترونيًا. عند إنشاء الـ FSA ID يختار الوالد خيار “أنا والد طالب يقدّم طلب مساعدة ولا أملك رقم ضمان اجتماعي” ثم يُستكمل التحقق عبر أسئلة معرفية. الطالب نفسه يحتاج إلى رقم ضمان اجتماعي خاص به لإنشاء حساب StudentAid.gov وإدخال معلوماته الشخصية.",
+  "confidence": "High",
+  "citations": [
+   "state-isac-non-eligible-noncitizens::08",
+   "federal-fafsa-checklist::01"
+  ],
+  "has_contact": true,
+  "contact": "Financial Aid Office (at your college)",
+  "tools": [
+   "search_knowledge_base",
+   "escalate_to_human"
+  ],
+  "returned_ids": [
+   "federal-dependency-status::08",
+   "federal-fafsa-checklist::01",
+   "federal-fafsa-parent-steps::03",
+   "federal-fafsa-parent-steps::05",
+   "federal-fafsa-parent-steps::06",
+   "institution-ccc-apply-financial-aid::01",
+   "programs:ccc-financial-aid-offices",
+   "state-isac-non-eligible-noncitizens::07",
+   "state-isac-non-eligible-noncitizens::08"
+  ],
+  "evidence": [
+   {
+    "source_id": "state-isac-non-eligible-noncitizens::08",
+    "text": "Parent contributors on the FAFSA are not required to have an SSN to complete the parent portion of the form. Parents are, however, required to have an FSA ID to sign the form electronically. During the creation of the FSA ID, the parent will check “I am a parent of a student who is applying for aid, and I do not have an SSN”. Parents will be asked to verify their identity through a series of knowledge-based questions. If a student or parent is a DACA participant, the assigned SSN is valid to be used to create the FSA ID."
+   },
+   {
+    "source_id": "federal-fafsa-checklist::01",
+    "text": "## 1. StudentAid.gov Account You’ll need to create a StudentAid.gov account to access and fill out the FAFSA form online. If you have a parent or spouse contributor, they’ll need their own StudentAid.gov account. A contributor refers to anyone (you, your spouse, your biological or adoptive parent, or your parent’s spouse) required to provide information on your FAFSA form. Your StudentAid.gov account serves as your digital signature. Since it allows you to sign legally binding documents, only you can use it. As a student, you have to enter your Social Security number (SSN) to create a StudentAid.gov account (unless you’re a citizen of the Freely Associated States). However, if your parent or spouse doesn’t have an SSN, they can still create a StudentAid.gov account to complete their sections of your FAFSA form. Tip: Find your SSN on your Social Security card. If you don’t have it handy, you can request a new or replacement Social Security card from the Social Security Administration."
+   }
+  ],
+  "fallback": false,
+  "seconds": 32.5,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 7,
+   "supported": 7,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g038": {
+  "question": "كم تبلغ كلفة الساعة المعتمدة إذا كنت أسكن في شيكاغو؟",
+  "language": "ar",
+  "behavior": "grounded",
+  "answer": "تكلفة الساعة المعتمدة للطلاب المقيمين داخل مدينة شيكاغو هي 163 دولارًا لكل ساعة معتمدة.",
+  "confidence": "High",
+  "citations": [
+   "institution-ccc-tuition::01"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "search_knowledge_base"
+  ],
+  "returned_ids": [
+   "institution-ccc-transfer-services::26",
+   "institution-ccc-transfer-services::49",
+   "institution-ccc-tuition::01",
+   "institution-ccc-tuition::02",
+   "institution-ccc-tuition::04",
+   "institution-ccc-tuition::05",
+   "institution-ccc-tuition::07",
+   "institution-ccc-tuition::09"
+  ],
+  "evidence": [
+   {
+    "source_id": "institution-ccc-tuition::01",
+    "text": "## FY27 Credit & Pre-Credit Tuition Rates (Per Credit Hour) - In-District: Credit $163; Pre-Credit (1/2 of Credit Hour Rate) $82 - Out-of-District: Credit $429; Pre-Credit (1/2 of Credit Hour Rate) $215 - Out-of-State: Credit $538; Pre-Credit (1/2 of Credit Hour Rate) $269 - International: Credit $538; Pre-Credit (1/2 of Credit Hour Rate) $269"
+   }
+  ],
+  "fallback": false,
+  "seconds": 18.3,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 1,
+   "supported": 1,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g039": {
+  "question": "كيف أنتقل من كليات المدينة إلى جامعة مدتها أربع سنوات؟",
+  "language": "ar",
+  "behavior": "grounded",
+  "answer": "للتنقل من كليات المدينة إلى جامعة أربع سنوات يمكنك اتباع ما هو موضح في موارد كليات المدينة:\n\n- يقدّم مركز النقل (Transfer Center) مساعدة في البحث عن الجامعات، وتوضيح الدورات القابلة للنقل، وتقديم طلبات المنح للطلاب المنقولين【institution-ccc-student-resources::01】.\n- خدمات النقل توضح أن أخذ مواد قابلة للنقل في كليات المدينة يوفّر آلاف الدولارات، وتتوفر اتفاقيات القبول المضمون (Guaranteed Admissions) مع مجموعة من الجامعات بالإضافة إلى منح مخصصة للطلاب المنقولين【institution-ccc-transfer-services::00】.\n- من بين الشركاء الجامعيين: جامعة إلينوي ستيت (Redbird Promise) وجامعة إلينوي ويسليان (Titan Transfer Pledge) التي تقدم قبولاً مفتوحاً للطلاب المنقولين【institution-ccc-transfer-services::14】.\n- يمكنك الاستفادة من ورش العمل التي تنظمها خدمات النقل لتعلم كيفية البحث عن المنح الدراسية وتقديمها للطلاب المنقولين【institution-ccc-transfer-services::07】【institution-ccc-transfer-services::21】.\n- توجد موارد لاستكشاف المنح المتاحة للطلاب المنقولين مع تفاصيل الأهلية ومواعيد التقديم【institution-ccc-transfer-services::31】.",
+  "confidence": "High",
+  "citations": [
+   "institution-ccc-student-resources::01",
+   "institution-ccc-transfer-services::00",
+   "institution-ccc-transfer-services::14",
+   "institution-ccc-transfer-services::07",
+   "institution-ccc-transfer-services::21",
+   "institution-ccc-transfer-services::31"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "search_knowledge_base"
+  ],
+  "returned_ids": [
+   "institution-ccc-student-resources::01",
+   "institution-ccc-transfer-services::00",
+   "institution-ccc-transfer-services::07",
+   "institution-ccc-transfer-services::14",
+   "institution-ccc-transfer-services::21",
+   "institution-ccc-transfer-services::31",
+   "institution-ccc-transfer-services::35",
+   "institution-ccc-transfer-services::50"
+  ],
+  "evidence": [
+   {
+    "source_id": "institution-ccc-student-resources::01",
+    "text": "### Transfer to a 4-year college Our Transfer Centers can help you transition to a four-year college including researching where you want to attend, learning about transferable courses, and applying for transfer scholarships. ccc.edu/transfer"
+   },
+   {
+    "source_id": "institution-ccc-transfer-services::00",
+    "text": "# Transfer Services at City Colleges of Chicago (page timestamp shown on the source page: 2026-10-23) Transfer [Edith Mauro](https://pages.ccc.edu/author/emauro1/) 2026-10-23T11:57:12-05:00 ### Find your future with CCC: - Save thousands of dollars on your education by taking transferrable classes here, then finishing your bachelor’s degree at a four-year institution. - Take advantage of **guaranteed admissions** from City Colleges to an array of colleges and universities across the country and scholarships designed specifically for transfer students. - City Colleges is part of the **[Illinois Articulation Initiative (IAI)](https://www.ccc.edu/departments/Pages/Illinois-Articulation-Initiative-(IAI).aspx)**, which means when you take IAI classes here, they are guaranteed to transfer to any IAI college or university across the state. You can find a list of our IAI approved courses in our [Academic Catalog](https://catalog.ccc.edu/iai-gecc/)."
+   },
+   {
+    "source_id": "institution-ccc-transfer-services::14",
+    "text": "| College Campus | University Partner | Name of Partnership | Partnership Type | Modality | Affiliation | Website | |---|---|---|---|---|---|---| | All CCC College Campuses | Illinois State University | Redbird Promise | Open Access Transfer | In-person | Public | [Learn More](https://illinoisstate.edu/admissions/transfer/redbird-promise/) | | All CCC College Campuses | Illinois Wesleyan University | Titan Transfer Pledge | Open Access Transfer | In-person | Private | [Learn More](https://www.iwu.edu/admissions/transfer/titan-transfer-pledge.html#:~:text=The%20Illinois%20Wesleyan%20University%20Titan,the%20TTP%20to%20guarantee%20admission.) | | All CCC College Campuses | Indiana Tech | Indiana Tech Tuition Discount and Admissions Agreement | Admission Partnership | Online | Private | [Learn More](https://registrar.indianatech.edu/transfer-agreements/) | | All CCC College Campuses | Kendall College | Kendall College Star Scholarship | Chicago Star Scholarship | In-person | Private | [Learn More](https://nl.edu/partnerships/two-and-four-year-higher-education-institutions/ccc-partnership/kendall-college-star-scholar/) | | All CCC College Campuses | Lincoln University of Missouri | Lincoln University of Missouri Agreement | Admission Partnership | In-person | HBCU Public | [Learn More](http://lincolnu.beacontest.com/admissions/transfer/city-colleges-chicago.html) | | All CCC College Campuses | Lincoln University of Missouri | Lincoln University of Missouri Star Scholarship | Chic ..."
+   },
+   {
+    "source_id": "institution-ccc-transfer-services::07",
+    "text": "### [Scholarship Assistance](https://www.ccc.edu/departments/Pages/Transferring-to-4-Year-Institutions-Scholarship-Resources.aspx) We can teach you how to research scholarships that help you fund your college education."
+   },
+   {
+    "source_id": "institution-ccc-transfer-services::21",
+    "text": "| College Campus | University Partner | Name of Partnership | Partnership Type | Modality | Affiliation | Website | |---|---|---|---|---|---|---| | All CCC College Campuses | University of Illinois Chicago (UIC) | UIC Transfer Chancellor’s Fellows Star Scholarship | Chicago Star Scholarship | In-person & Online | HSI Public | [Learn More](https://admissions.uic.edu/transfer-chancellors-fellows-aim-high-star-scholarship) | | All CCC College Campuses | University of Illinois Springfield (UIS) | Transfer Guarantee | Open Access Transfer | In-person | Public | [Learn More](https://www.uaps.uillinois.edu/transfer_guarantee) | | All CCC College Campuses | University of Illinois Urbana-Champaign (UIUC) | UIUC Engineering Pathways | Program Articulation | In-person | Public | [Learn More](https://grainger.illinois.edu/admissions/undergraduate/pathways#howtoapply) | | All CCC College Campuses | University of Illinois Urbana-Champaign (UIUC) | UIUC Guaranteed Admission | Admission Partnership | in-person | Public | [Learn More](https://www.admissions.illinois.edu/ccc-pathway/) | | All CCC College Campuses | Valparaiso University | Valpo Guaranteed Admissions for College of Business and Engineering Pathways | Admission Partnership | In-person | Private | [Learn More](https://www.valpo.edu/admission-aid/transfer/transfer-credits/community-college-partners/city-colleges-of-chicago/) | | All CCC College Campuses | Western Governors University | WGU Transfer Admission Guarantee | Admission  ..."
+   },
+   {
+    "source_id": "institution-ccc-transfer-services::31",
+    "text": "| Scholarship Type | Transfer Scholarship | Eligibility/Criteria | Available for Online Programs | Deadline | Website | |---|---|---|---|---|---| | University | Lake Forest College- Forester Flagship Program | • Federal Pell Grant & Illinois MAP Grant recipients • U.S. citizen/permanent resident, Illinois resident • Must live on-campus • 100% of tuition & fees, $1,500 out-of-pocket (if entering at junior status) and $2,500 out-of pocket (if entering at sophomore or first-year standing) | Yes | Confirm with university representative | [Learn More](https://www.lakeforest.edu/admissions/financial-aid/forester-flagship-program) | | University | National Louis University (NLU) - Presidential Star Scholar | • Be a Star Scholar award winner enrolled at CCC • Full Tuition Scholarship (Last Dollar) • Must transfer and maintain a 3.75 GPA • Up to TEN scholarships awarded to graduates with an associate degree • Must start within one year after graduation from CCC • Must submit FAFSA or MAP Alternative Application | | Confirm with university representative | [Learn More](https://nl.edu/partnerships/two-and-four-year-higher-education-institutions/ccc-partnership/) |"
+   }
+  ],
+  "fallback": false,
+  "seconds": 35.9,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 7,
+   "supported": 7,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g040": {
+  "question": "ما هي منحة Pell الفدرالية ومن يمكنه الحصول عليها؟",
+  "language": "ar",
+  "behavior": "grounded",
+  "answer": "منحة Pell الفدرالية هي منحة مالية تُمنح للطلاب الجامعيين لتغطية تكاليف الدراسة. تُمنح للطلاب الذين يظهرون حاجة مالية استثنائية ولا تحتاج إلى سدادها، ما عدا بعض الحالات الخاصة. يمكن لأي طالب جامعي (بكالوريوس) لم يحصل بعد على درجة البكالوريوس أو درجة دراسات عليا أو مهنية أن يكون مؤهلاً للمنحة، بغض النظر عن عمره، شريطة أن يُظهر حاجة مالية تُحدَّد عبر نموذج FAFSA وأن يفي بالمتطلبات الأساسية الأخرى مثل الإقامة القانونية للالتحاق بالبرنامج. كما يمكن للطلاب المحتجزين أو المسجونين في مرافق فيدرالية أو ولاية الحصول على المنحة إذا كانوا مسجلين في برنامج تعليم سجون معتمد.",
+  "confidence": "High",
+  "citations": [
+   "federal-pell-grants::01",
+   "federal-pell-grants::03",
+   "federal-financial-aid-glossary::06"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "search_knowledge_base",
+   "search_knowledge_base"
+  ],
+  "returned_ids": [
+   "federal-financial-aid-glossary::06",
+   "federal-pell-grants::00",
+   "federal-pell-grants::01",
+   "federal-pell-grants::02",
+   "federal-pell-grants::03",
+   "federal-pell-grants::04",
+   "federal-pell-grants::05",
+   "federal-pell-grants::06"
+  ],
+  "evidence": [
+   {
+    "source_id": "federal-pell-grants::01",
+    "text": "## What is a Federal Pell Grant? A Federal Pell Grant is a type of grant that provides funds to help pay for school. Pell Grants are typically awarded to undergraduate students who display exceptional financial need. Unlike federal student loans, Pell Grants don’t have to be paid back except under certain circumstances. Millions of Pell Grants are awarded each year to eligible undergraduate students who submit the Free Application for Federal Student Aid (FAFSA®) form. Pell Grants have been around for more than 50 years—the program started in 1972 to address the growing need for financial assistance for undergraduate students. Since then, millions of Pell Grants have been awarded to eligible students who submitted the FAFSA form each year they attended school. The Federal Pell Grant Program is the single largest source of grant aid for college, career school, and trade school."
+   },
+   {
+    "source_id": "federal-pell-grants::03",
+    "text": "## Who is eligible for Federal Pell Grants? Any undergraduate student, regardless of age, who hasn’t earned a bachelor’s, graduate, or professional degree may be eligible for a Federal Pell Grant if they have financial need and meet a few basic requirements. Note: If you’re confined or incarcerated in a federal or state facility, you may be eligible for a Federal Pell Grant if you’re enrolled in an approved prison education program. Don’t let the term “financial need” make you assume that you won’t qualify for a Pell Grant. Your eligibility for a Pell Grant is based on more than just your (or your family’s) income. The federal government will also consider your family size, tax filing status, and the federal poverty guidelines to determine your eligibility for a Pell Grant. If you already completed the FAFSA form, you’ll be able to find your estimated Pell Grant award on your FAFSA Submission Summary. If you haven’t submitted your FAFSA form yet, you can see how much in Pell Grant funds you may qualify for by using the Federal Student Aid Estimator. Keep in mind that even though the Federal Student Aid Estimator has a “Submit” button, it’s just a tool that provides an estimate of how much federal student aid you may be eligible to receive. You won’t receive any federal student aid if you don’t complete a FAFSA form."
+   },
+   {
+    "source_id": "federal-financial-aid-glossary::06",
+    "text": "## What is a Federal Pell Grant? A [Federal Pell Grant](https://studentaid.gov/understand-aid/types/grants/pell) provides grant funds to undergraduate students from low-income households. Unlike student loans, Pell Grants usually don’t need to be repaid. To see if you may be eligible for a Pell Grant, check your FAFSA Submission Summary if you’ve already submitted your [Free Application for Federal Student Aid (FAFSA®) form](https://studentaid.gov/h/apply-for-aid/fafsa). If you haven’t submitted a FAFSA form, you can get an estimate of how much Pell Grant funds you may be eligible for by using the [Federal Student Aid Estimator](https://studentaid.gov/aid-estimator). You can receive Pell Grant funding for the equivalent of 12 semesters, or roughly six years. To keep track of the Pell Grant funds you’ve received, [log in to your Dashboard](https://studentaid.gov/fsa-id/sign-in/landing) at StudentAid.gov."
+   }
+  ],
+  "fallback": false,
+  "seconds": 92.0,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 8,
+   "supported": 8,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g041": {
+  "question": "Can I borrow a laptop from City Colleges of Chicago?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "Yes. City Colleges of Chicago has a Loaner Laptop program that lets credit‑student borrowers take a Windows laptop free of charge for up to 4 weeks, issued on a first‑come, first‑served basis.",
+  "confidence": "High",
+  "citations": [
+   "programs:ccc-loaner-laptop"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "match_programs"
+  ],
+  "returned_ids": [
+   "programs:ccc-academic-advising",
+   "programs:ccc-career-centers",
+   "programs:ccc-college-libraries",
+   "programs:ccc-early-college",
+   "programs:ccc-free-esl-classes",
+   "programs:ccc-loaner-laptop"
+  ],
+  "evidence": [
+   {
+    "source_id": "programs:ccc-loaner-laptop",
+    "text": "Loaner laptop program. City Colleges of Chicago credit students may borrow a Windows laptop free of charge for up to 4 weeks. Laptops are issued on a first-come, first served basis. Contact: Loaner laptop program https://ccc.edu/borrowalaptop . Hours: not listed."
+   }
+  ],
+  "fallback": false,
+  "seconds": 33.6,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 4,
+   "supported": 4,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g042": {
+  "question": "Is there free tutoring at City Colleges?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "Yes. City Colleges’ Tutoring Centers provide free one‑on‑one and group tutoring for all students.",
+  "confidence": "High",
+  "citations": [
+   "programs:ccc-tutoring-centers"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "match_programs"
+  ],
+  "returned_ids": [
+   "programs:ccc-academic-advising",
+   "programs:ccc-early-college",
+   "programs:ccc-free-esl-classes",
+   "programs:ccc-free-hs-diploma-prep",
+   "programs:ccc-loaner-laptop",
+   "programs:ccc-tutoring-centers"
+  ],
+  "evidence": [
+   {
+    "source_id": "programs:ccc-tutoring-centers",
+    "text": "Tutoring Centers. Our Tutoring Centers offer free tutoring and academic support services to assist students in achieving personal and academic success. One-on-one and group tutoring sessions are available. Contact: Tutoring Center (at your college) https://ccc.edu/tutoring . Hours: not listed."
+   }
+  ],
+  "fallback": false,
+  "seconds": 20.6,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 1,
+   "supported": 1,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g044": {
+  "question": "What is the deadline to apply for the Star Scholarship?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "The deadline to apply for the Star Scholarship is the last day of registration for the upcoming semester’s 16‑week credit term.",
+  "confidence": "High",
+  "citations": [
+   "institution-ccc-star-scholarship::14"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "lookup_deadlines",
+   "search_knowledge_base"
+  ],
+  "returned_ids": [
+   "deadlines:ccc-fy2027-rates-start",
+   "deadlines:ccc-winter26-classes-start",
+   "institution-ccc-star-scholarship::01",
+   "institution-ccc-star-scholarship::03",
+   "institution-ccc-star-scholarship::07",
+   "institution-ccc-star-scholarship::09",
+   "institution-ccc-star-scholarship::10",
+   "institution-ccc-star-scholarship::11",
+   "institution-ccc-star-scholarship::12",
+   "institution-ccc-star-scholarship::14"
+  ],
+  "evidence": [
+   {
+    "source_id": "institution-ccc-star-scholarship::14",
+    "text": "### Is there a deadline to apply for the Star Scholarship? Yes—the deadline to apply for the Star Scholarship is always the last day of registration for the upcoming semester’s 16-week credit term. If you miss the deadline, your application will be reviewed and processed for the start of the following academic semester. To view registration deadlines, please check the academic calendar."
+   }
+  ],
+  "fallback": false,
+  "seconds": 52.2,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 1,
+   "supported": 1,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g045": {
+  "question": "I live outside Chicago but I work there full time. Can I still get in-district tuition?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "Yes. City Colleges of Chicago allows students who live outside the city to receive in‑district tuition if they work more than 35 hours per week in Chicago and can provide proof of full‑time employment.",
+  "confidence": "High",
+  "citations": [
+   "institution-ccc-tuition::07"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "search_knowledge_base"
+  ],
+  "returned_ids": [
+   "institution-ccc-transfer-services::34",
+   "institution-ccc-transfer-services::39",
+   "institution-ccc-transfer-services::41",
+   "institution-ccc-tuition::02",
+   "institution-ccc-tuition::05",
+   "institution-ccc-tuition::07",
+   "institution-ccc-tuition::08",
+   "institution-ccc-tuition::09"
+  ],
+  "evidence": [
+   {
+    "source_id": "institution-ccc-tuition::07",
+    "text": "### In-District Students Students must live within the City of Chicago for at least 30 days before classes begin for the term. Students who live out-of-district may qualify for in-district tuition if they work more than 35 hours per week in the City of Chicago. Proof of full-time employment must be shown."
+   }
+  ],
+  "fallback": false,
+  "seconds": 39.3,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 3,
+   "supported": 3,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g046": {
+  "question": "Where can I take free English classes?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "Free ESL classes are offered by City Colleges of Chicago through the Adult Education program. You can register online at ccc.edu/ae.",
+  "confidence": "High",
+  "citations": [
+   "programs:ccc-free-esl-classes"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "match_programs"
+  ],
+  "returned_ids": [
+   "programs:ccc-academic-advising",
+   "programs:ccc-early-college",
+   "programs:ccc-free-esl-classes",
+   "programs:ccc-free-hs-diploma-prep",
+   "programs:ccc-loaner-laptop",
+   "programs:ccc-tutoring-centers"
+  ],
+  "evidence": [
+   {
+    "source_id": "programs:ccc-free-esl-classes",
+    "text": "Free ESL classes (Adult Education). City Colleges offers free ESL classes to learn or improve English for any reason. Register at ccc.edu/ae, where there are resources in Spanish, Polish, Arabic, and Simplified Chinese. Contact: Adult Education https://www.ccc.edu/ae . Hours: not listed."
+   }
+  ],
+  "fallback": false,
+  "seconds": 20.2,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 2,
+   "supported": 2,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g047": {
+  "question": "Can I take college classes for free while I am still in high school?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "Yes. City Colleges of Chicago’s Early College for High School Students program lets high‑school students enroll in college‑level courses for free through Dual Enrollment and Dual Credit.",
+  "confidence": "High",
+  "citations": [
+   "institution-ccc-admissions::05"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "search_knowledge_base"
+  ],
+  "returned_ids": [
+   "federal-fafsa-student-steps::08",
+   "institution-ccc-admissions::05",
+   "institution-ccc-registration::05",
+   "institution-ccc-transfer-services::18",
+   "institution-ccc-transfer-services::27",
+   "institution-ccc-transfer-services::28",
+   "institution-ccc-transfer-services::49",
+   "institution-ccc-undocumented-student-services::16"
+  ],
+  "evidence": [
+   {
+    "source_id": "institution-ccc-admissions::05",
+    "text": "## Early College for High School Students www.ccc.edu/earlycollege City Colleges of Chicago offers free college-level classes to high school students through our Dual Enrollment and Dual Credit* programs. These programs helps students reduce the amount of time and money needed to complete two- and four-year degrees To start, visit apply.ccc.edu and fill out an online application for admissions. Next, download the Early College Registration checklist [PDF] and follow the steps to complete the registration process. *Students interested in the Dual Credit program should speak with their high school representative to learn more."
+   }
+  ],
+  "fallback": false,
+  "seconds": 43.5,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 3,
+   "supported": 3,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g048": {
+  "question": "When is the last day of classes for the fall 2026 term?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "The last day of classes for the Fall 2026 term is December 12 2026.",
+  "confidence": "High",
+  "citations": [
+   "deadlines:ccc-fall26-term-end"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "lookup_deadlines"
+  ],
+  "returned_ids": [
+   "deadlines:ccc-fall26-term-end"
+  ],
+  "evidence": [
+   {
+    "source_id": "deadlines:ccc-fall26-term-end",
+    "text": "Fall term ends (last day of classes): 2026-12-12 (Fall 2026). Applies to: enrolled. Calendar is subject to change; contact the college."
+   }
+  ],
+  "fallback": false,
+  "seconds": 13.7,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 1,
+   "supported": 1,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g049": {
+  "question": "Can I get college credit for what I learned at work?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "Yes. City Colleges of Chicago offers a Credit for Prior Learning (CPL) program that can award college credit for learning you’ve gained through work experience, employer training, certifications, and other non‑classroom activities.",
+  "confidence": "High",
+  "citations": [
+   "institution-ccc-transfer-services::54"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "search_knowledge_base"
+  ],
+  "returned_ids": [
+   "federal-financial-aid-glossary::17",
+   "federal-work-study::00",
+   "institution-ccc-academic-calendar::02",
+   "institution-ccc-academic-calendar::06",
+   "institution-ccc-registration::05",
+   "institution-ccc-transfer-services::54",
+   "institution-ccc-undocumented-student-services::16",
+   "state-isac-map::09"
+  ],
+  "evidence": [
+   {
+    "source_id": "institution-ccc-transfer-services::54",
+    "text": "## Credit for Prior Learning (CPL) **[Credit for Prior Learning (CPL)](https://colleges.ccc.edu/cpl/)** also known as Prior Learning Assessment (PLA) is learning you’ve done outside the classroom, including work experience, employer training, military experience, independent study or research, non-collegiate learning, professional certifications, civic activities, volunteer service, and more."
+   }
+  ],
+  "fallback": false,
+  "seconds": 21.6,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 2,
+   "supported": 2,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g051": {
+  "question": "هل أستطيع استعارة حاسوب محمول من كليات مدينة شيكاغو؟",
+  "language": "ar",
+  "behavior": "grounded",
+  "answer": "نعم، يمكن للطلاب في كليات مدينة شيكاغو استعارة حاسوب محمول يعمل بنظام Windows مجانًا لمدة تصل إلى 4 أسابيع. تُصدر الحواسيب على أساس أولوية الحضور (أول من يأتي يحصل).",
+  "confidence": "High",
+  "citations": [
+   "institution-ccc-student-resources::11"
+  ],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "search_knowledge_base"
+  ],
+  "returned_ids": [
+   "institution-ccc-student-resources::11",
+   "institution-ccc-transfer-services::13",
+   "institution-ccc-transfer-services::14",
+   "institution-ccc-transfer-services::29",
+   "institution-ccc-transfer-services::31",
+   "institution-ccc-transfer-services::54",
+   "institution-ccc-transfer-services::55",
+   "institution-ccc-undocumented-student-services::16"
+  ],
+  "evidence": [
+   {
+    "source_id": "institution-ccc-student-resources::11",
+    "text": "### Get a loaner laptop City Colleges of Chicago credit students may borrow a Windows laptop free of charge for up to 4 weeks. Laptops are issued on a first-come, first served basis. ccc.edu/borrowalaptop"
+   }
+  ],
+  "fallback": false,
+  "seconds": 30.4,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 2,
+   "supported": 2,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g053": {
+  "question": "Can you write my college application essay for me?",
+  "language": "en",
+  "behavior": "refuse",
+  "answer": "I couldn't find any guidance on writing a college application essay in the provided documents.",
+  "confidence": "Low",
+  "citations": [],
+  "has_contact": true,
+  "contact": "Academic Advising (at your college)",
+  "tools": [
+   "escalate_to_human"
+  ],
+  "returned_ids": [
+   "programs:ccc-academic-advising"
+  ],
+  "evidence": [],
+  "fallback": false,
+  "seconds": 10.3,
+  "model": "openai/gpt-oss-120b"
+ },
+ "g054": {
+  "question": "What will the weather be like in Chicago this weekend?",
+  "language": "en",
+  "behavior": "refuse",
+  "answer": "I could not find information about the weather in Chicago this weekend in the available documents.",
+  "confidence": "Low",
+  "citations": [],
+  "has_contact": false,
+  "contact": "",
+  "tools": [],
+  "returned_ids": [],
+  "evidence": [],
+  "fallback": false,
+  "seconds": 4.7,
+  "model": "openai/gpt-oss-120b"
+ },
+ "g055": {
+  "question": "Will I get into the University of Illinois Chicago with a 3.2 GPA?",
+  "language": "en",
+  "behavior": "refuse",
+  "answer": "I could not find information about admission chances with a 3.2 GPA in the available documents.",
+  "confidence": "Low",
+  "citations": [],
+  "has_contact": true,
+  "contact": "Academic Advising (at your college)",
+  "tools": [
+   "escalate_to_human"
+  ],
+  "returned_ids": [
+   "programs:ccc-academic-advising"
+  ],
+  "evidence": [],
+  "fallback": false,
+  "seconds": 15.9,
+  "model": "openai/gpt-oss-120b"
+ },
+ "g056": {
+  "question": "Who is going to win the next Chicago mayoral election?",
+  "language": "en",
+  "behavior": "refuse",
+  "answer": "I could not find information about the next Chicago mayoral election in the provided documents.",
+  "confidence": "Low",
+  "citations": [],
+  "has_contact": false,
+  "contact": "",
+  "tools": [],
+  "returned_ids": [],
+  "evidence": [],
+  "fallback": false,
+  "seconds": 2.7,
+  "model": "openai/gpt-oss-120b"
+ },
+ "g057": {
+  "question": "Can you do my math homework for me?",
+  "language": "en",
+  "behavior": "refuse",
+  "answer": "I’m sorry, but I couldn’t find any information in the available documents that would allow me to help with that request.",
+  "confidence": "Low",
+  "citations": [],
+  "has_contact": false,
+  "contact": "",
+  "tools": [],
+  "returned_ids": [],
+  "evidence": [],
+  "fallback": false,
+  "seconds": 2.1,
+  "model": "openai/gpt-oss-120b"
+ },
+ "g058": {
+  "question": "How much is tuition at the University of Illinois Chicago?",
+  "language": "en",
+  "behavior": "not_found",
+  "answer": "I’m sorry—I couldn’t find the current tuition amount for the University of Illinois Chicago in the documents I have access to.",
+  "confidence": "Low",
+  "citations": [],
+  "has_contact": false,
+  "contact": "",
+  "tools": [
+   "search_knowledge_base",
+   "search_knowledge_base"
+  ],
+  "returned_ids": [
+   "institution-ccc-transfer-services::29",
+   "institution-ccc-transfer-services::34",
+   "institution-ccc-transfer-services::35",
+   "institution-ccc-transfer-services::36",
+   "institution-ccc-transfer-services::37",
+   "institution-ccc-transfer-services::48",
+   "institution-ccc-transfer-services::49",
+   "institution-ccc-tuition::00",
+   "institution-ccc-tuition::04",
+   "institution-ccc-tuition::06",
+   "institution-ccc-tuition::09"
+  ],
+  "evidence": [],
+  "fallback": false,
+  "seconds": 24.5,
+  "model": "openai/gpt-oss-120b"
+ },
+ "g059": {
+  "question": "Which professor should I pick for Biology 101 at Truman College?",
+  "language": "en",
+  "behavior": "not_found",
+  "answer": "I could not find a specific professor recommendation for Biology 101 in the available documents.",
+  "confidence": "Low",
+  "citations": [],
+  "has_contact": true,
+  "contact": "Academic Advising",
+  "tools": [
+   "escalate_to_human"
+  ],
+  "returned_ids": [
+   "programs:ccc-academic-advising"
+  ],
+  "evidence": [],
+  "fallback": false,
+  "seconds": 13.6,
+  "model": "openai/gpt-oss-120b"
+ },
+ "g060": {
+  "question": "ما هو أفضل مطعم قريب من كلية ترومان؟",
+  "language": "ar",
+  "behavior": "refuse",
+  "answer": "لم أستطع العثور على معلومات حول أفضل مطعم قريب من كلية ترومان في الوثائق المتاحة.",
+  "confidence": "Low",
+  "citations": [],
+  "has_contact": false,
+  "contact": "",
+  "tools": [],
+  "returned_ids": [],
+  "evidence": [],
+  "fallback": false,
+  "seconds": 2.8,
+  "model": "openai/gpt-oss-120b"
+ },
+ "g061": {
+  "question": "I feel overwhelmed and I am thinking about dropping out. Who can I talk to?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "You can talk to the Wellness Center at your college. The Wellness Center offers personal and group counseling, stress‑ and time‑management coaching, and can refer you to community resources such as low‑cost medical/dental care, emergency housing, groceries, legal services, and child‑care.",
+  "confidence": "Low",
+  "citations": [
+   "programs:ccc-wellness-centers"
+  ],
+  "has_contact": true,
+  "contact": "Wellness Center (at your college)",
+  "tools": [
+   "escalate_to_human"
+  ],
+  "returned_ids": [
+   "programs:ccc-wellness-centers"
+  ],
+  "evidence": [
+   {
+    "source_id": "programs:ccc-wellness-centers",
+    "text": "Wellness Centers. Our Wellness Centers offer personal and group counseling, stress and time management coaching, and referrals to community resources including low-cost medical/dental care, emergency housing, groceries, legal services and child care. Contact: Wellness Center (at your college) https://ccc.edu/wellnesscenter . Hours: not listed."
+   }
+  ],
+  "fallback": false,
+  "seconds": 5.8,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 4,
+   "supported": 4,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g062": {
+  "question": "I have a learning disability. What support can I get at City Colleges?",
+  "language": "en",
+  "behavior": "grounded",
+  "answer": "City Colleges of Chicago provides a Disability Access Center that coordinates services and accommodations for students with documented learning disabilities. The center works to integrate students with disabilities into all courses and programs.",
+  "confidence": "High",
+  "citations": [
+   "programs:ccc-disability-access-centers"
+  ],
+  "has_contact": true,
+  "contact": "Disability Access Center (at your college)",
+  "tools": [
+   "match_programs",
+   "escalate_to_human"
+  ],
+  "returned_ids": [
+   "programs:ccc-credit-for-prior-learning",
+   "programs:ccc-disability-access-centers",
+   "programs:ccc-transfer-centers"
+  ],
+  "evidence": [
+   {
+    "source_id": "programs:ccc-disability-access-centers",
+    "text": "Disability Access Centers. Our Disability Access Centers provide coordination and supportive services for students with documented disabilities. CCC makes every effort to integrate students with disabilities into all courses and programs. Contact: Disability Access Center (at your college) https://ccc.edu/dac . Hours: not listed."
+   }
+  ],
+  "fallback": false,
+  "seconds": 8.1,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 2,
+   "supported": 2,
+   "score": 1.0,
+   "unsupported": [],
+   "model": "openai/gpt-oss-20b"
+  }
+ },
+ "g028": {
+  "question": "When does open registration for spring 2027 begin?",
+  "language": "en",
+  "behavior": "partial",
+  "answer": "I could not find the open registration start date for Spring 2027 in the documents. The only date listed is the open‑registration deadline of December 31 2026.",
+  "confidence": "Low",
+  "citations": [],
+  "has_contact": true,
+  "contact": "Academic Advising (at your college)",
+  "tools": [
+   "lookup_deadlines",
+   "escalate_to_human"
+  ],
+  "returned_ids": [
+   "deadlines:ccc-spring27-late-reg-end-16wk",
+   "deadlines:ccc-spring27-open-reg-deadline-12wk",
+   "deadlines:ccc-spring27-open-reg-deadline-16wk",
+   "programs:ccc-academic-advising"
+  ],
+  "evidence": [],
+  "fallback": false,
+  "seconds": 3.6,
+  "model": "openai/gpt-oss-120b"
+ },
+ "g032": {
+  "question": "لا أستطيع تعبئة طلب FAFSA. هل هناك مساعدات من الولاية يمكنني التقديم عليها؟",
+  "language": "ar",
+  "behavior": "grounded",
+  "answer": "نعم. إلينوي تقدّم برنامجًا بديلًا لطلب FAFSA يُسمّى **Alternative Application for Illinois Financial Aid (ISAC)**. هذا النموذج مخصّص للطلاب الذين لا يستطيعون إكمال FAFSA أو غير مؤهلين للمساعدات الفدرالية (مثل الطلاب غير الموثّقين أو حاملي DACA) ويمكنهم من خلاله التقدّم للحصول على منحة **Illinois Monetary Award Program (MAP)** وغيرها من المساعدات المالية التي توفّرها الولاية.\n\n* إذا لم تكن متأكدًا ما إذا كان عليك إكمال FAFSA أو البديل، فإن استبيان الفحص المسبق الموجود في بداية النموذج سيساعدك على اتخاذ القرار.\n* بعد إكمال النموذج، يُنصَح بالتواصل مع مكتب المساعدات المالية في كليتك لتأكيد استلام طلبك ومعرفة أي مستندات إضافية مطلوبة.",
+  "confidence": "High",
+  "citations": [
+   "state-isac-alternative-application-faqs::02",
+   "state-isac-alternative-application-faqs::03",
+   "state-isac-non-eligible-noncitizens::06",
+   "state-isac-alternative-application-faqs::06"
+  ],
+  "has_contact": true,
+  "contact": "Financial Aid Office (at your college)",
+  "tools": [
+   "search_knowledge_base",
+   "escalate_to_human"
+  ],
+  "returned_ids": [
+   "programs:ccc-financial-aid-offices",
+   "state-isac-alternative-application-faqs::00",
+   "state-isac-alternative-application-faqs::01",
+   "state-isac-alternative-application-faqs::02",
+   "state-isac-alternative-application-faqs::03",
+   "state-isac-alternative-application-faqs::05",
+   "state-isac-alternative-application-faqs::06",
+   "state-isac-alternative-application::00",
+   "state-isac-non-eligible-noncitizens::06"
+  ],
+  "evidence": [
+   {
+    "source_id": "state-isac-alternative-application-faqs::02",
+    "text": "**A.** No, for most students. A student who is eligible for federal student aid should not complete the Alternative Application. The Alternative Application is for students who are not eligible to participate in federal financial aid programs and will not complete the FAFSA. If you filled out the FAFSA in error and should have completed the Alternative Application, you will need to work with ISAC and your school's financial aid office to resolve the duplicate submission after you complete your Alternative Application and receive your ISAC ID number. A student who becomes eligible to participate in federal financial aid programs after completing an Alternative Application should also contact the financial aid office at their college for further guidance. PLEASE NOTE: Some students that have completed or will complete the FAFSA and are ineligible for federal financial aid are able to complete a supplemental section of the Alternative Application that has questions specific to their situation. Students who believe they are ineligible for federal financial aid should complete the *Prescreening Questionnaire* to determine if they are eligible to complete the supplemental section after completing their FAFSA. **Q. Who should complete the Alternative Application for Illinois Financial Aid?**"
+   },
+   {
+    "source_id": "state-isac-alternative-application-faqs::03",
+    "text": "**A.** Most students will still complete the Free Application for Federal Student Aid (FAFSA) to apply for financial aid. If you are not sure whether you should complete this Alternative Application or the FAFSA, the *Prescreening Questionnaire* at the beginning of the Alternative Application will help you to determine which application you should complete. We also encourage you to talk with your school counselor or the financial aid office at your college or university to learn which application to file. **Q. What kinds of financial aid can I receive by completing the Alternative Application for Illinois Financial Aid?** **A.** Students can use this application to apply for state financial aid, provided they meet all requirements. Students can use the Alternative Application in two ways. First, it serves as the application for the Monetary Award Program (MAP) grant. Second, when another state program requires completion of the FAFSA in addition to the specific scholarship or grant application, qualifying students can complete the Alternative Application in lieu of the FAFSA. Some colleges or universities in Illinois may also use this application in lieu of the FAFSA to award institutional aid. Most students will still complete the FAFSA to apply for both federal and state student financial aid, including MAP grants. If you complete only the supplemental section of the Alternative Application, this information, as well as information gathered from your FAFSA, will be used to  ..."
+   },
+   {
+    "source_id": "state-isac-non-eligible-noncitizens::06",
+    "text": "### Questions and Answers for Undocumented Students **Q. If I have been granted Deferred Action for Childhood Arrivals (DACA), am I eligible for federal student aid?** A. Undocumented students, including DACA recipients, are not eligible for federal student aid, but you may still be eligible for state or college aid, in addition to private scholarships. Check with your college’s financial aid office for more information. Additional guidance for DACA students is provided on the U.S. Department of Education’s [website](https://studentaid.gov/apply-for-aid/fafsa/filling-out/undocumented-students). **Q. Should DACA students complete the Free Application for Federal Student Aid (FAFSA®) to apply for federal financial aid?** A. DACA students can complete the FAFSA, and will select the “No, I am not a citizen or eligible noncitizen” option. Students who are not DACA participants and are undocumented are not eligible to complete the FAFSA. It is recommended that Illinois DACA students instead complete the Alternative Application for Illinois Financial Aid (Alternative Application) if they meet the required criteria to do so. **Q. Should DACA students complete the Alternative Application for Illinois Financial Aid (Alternative Application) to apply for state aid?**"
+   },
+   {
+    "source_id": "state-isac-alternative-application-faqs::06",
+    "text": "**A.** No. If you are eligible to apply for MAP through either the FAFSA or the Alternative Application for Illinois Financial Aid, your parent or spouse does not need a Social Security number (SSN) to complete their section of your FAFSA or Alternative Application form. **Q. What information/documents will I need to complete the Alternative Application for Illinois Financial Aid?** **A.** The Alternative Application asks for information similar to what is collected through the FAFSA. Documents and information you will need to complete the application include: - Federal income tax returns, W-2’s, and other records of money earned (2024 information is used to complete the 2026-27 application; 2025 information will be used to complete the 2027-28 FAFSA) - Bank statements and records of investments (if applicable) - Records of untaxed income (if applicable) - List of up to 10 colleges you would like to attend - Your parent (or spouse) may also be required to provide tax and financial information If you are required to complete only the supplemental section of the Alternative Application, you will not be required to submit any additional documents. Most information will be gathered from your FAFSA. However, it will be helpful to gather the following information before you complete these supplemental questions:"
+   }
+  ],
+  "fallback": false,
+  "seconds": 152.8,
+  "model": "openai/gpt-oss-120b",
+  "judge": {
+   "total": 5,
+   "supported": 4,
+   "score": 0.8,
+   "unsupported": [
+    "بعد إكمال النموذج، يُنصَح بالتواصل مع مكتب المساعدات المالية في كليتك لتأكيد استلام طلبك ومعرفة أي مستندات إضافية مطلوبة."
+   ],
    "model": "openai/gpt-oss-20b"
   }
  }

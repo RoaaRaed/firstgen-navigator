@@ -25,6 +25,9 @@ from tests.test_agent import ctx  # noqa: E402
     ("My parents refuse to give me their tax information for the FAFSA", "financial_aid"),
     ("My parents do not have Social Security numbers. Can I fill out the FAFSA?", "financial_aid"),
     ("أهلي ليس لديهم أرقام ضمان اجتماعي. هل أقدر أعبي FAFSA؟", "financial_aid"),
+    ("I cannot file the FAFSA. Is there any state aid I can apply for?", "financial_aid"),
+    ("I can't fill out the FAFSA, what now?", "financial_aid"),
+    ("لا أستطيع تعبئة طلب FAFSA. هل هناك مساعدات من الولاية يمكنني التقديم عليها؟", "financial_aid"),
 ])
 def test_clear_cases_get_a_topic(question, topic):
     assert topic_for_question(question) == topic
@@ -35,6 +38,7 @@ def test_clear_cases_get_a_topic(question, topic):
     "When is the MAP grant deadline?",
     "Can I get an ice cream scholarship?",     # 'ice' inside another word is not ICE
     "ما هو موعد التسجيل؟",
+    "How do I fill out the FAFSA?",             # asking how is not the same as being unable to
     "",
 ])
 def test_ordinary_questions_get_no_topic(question):
@@ -139,3 +143,26 @@ def test_a_cited_office_that_another_tool_also_returned_keeps_its_confidence():
     ans = _answer(confidence="High", citations=[Citation(source_id="programs:ccc-undocumented-student-services",
                                                          label="Liaison")])
     assert _run("q", ans, trace).answer.confidence == "High"
+
+
+def _search_trace(tool="search_knowledge_base"):
+    return [FakeMsg("ai", "", tool_calls=[{"id": "1", "name": tool, "args": {}}]),
+            FakeMsg("tool", "t", tool_call_id="1", name=tool, artifact={"results": []}),
+            FakeMsg("ai", "draft")]
+
+
+def test_a_low_confidence_not_found_after_searching_names_the_default_office():
+    r = _run("When does open registration for spring 2027 begin?", _answer(), _search_trace("lookup_deadlines"))
+    assert r.answer.human_contact is not None
+    assert r.tool_calls[-1]["args"]["added_by"] == "code"
+
+
+def test_a_low_confidence_answer_without_any_search_gets_no_office():
+    r = _run("Write my essay for me", _answer())
+    assert r.answer.human_contact is None
+
+
+def test_a_confident_answer_after_searching_gets_no_extra_office():
+    r = _run("What is the maximum Pell Grant?", _answer(confidence="High", citations=[
+        Citation(source_id="institution-ccc-admissions::02", label="Admissions")]), _search_trace())
+    assert r.answer.human_contact is None
