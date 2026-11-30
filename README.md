@@ -130,7 +130,7 @@ Serve it with `INSTITUTION=uic` in `.env` or in the app's Secrets.
 
 ## What it costs
 
-The only variable cost is the Groq API. Embeddings, the search index and hosting are free. A preliminary model puts it at roughly **$0.007 per conversation** (3 questions), so about $3.50 a month for a one-office pilot and about $14 for one college. The free Groq tier covers roughly 15 to 20 questions a day, enough for development and a small demo. See [docs/cost_model.md](docs/cost_model.md) (preliminary until the full evaluation gives measured token counts).
+The only variable cost is the Groq API. Embeddings, the search index and hosting are free. Measured on the full evaluation run (2026-11-30): about **$0.0017 per question**, or roughly **$0.005 per conversation** (3 questions). That is about $2.60 a month for a one-office pilot and about $10 for one college, before a 25% safety margin. The free Groq tier covers roughly 24 questions a day, enough for development and a small demo. See [docs/cost_model.md](docs/cost_model.md) for the token counts and the method.
 
 ## Deploy to Streamlit Community Cloud
 
