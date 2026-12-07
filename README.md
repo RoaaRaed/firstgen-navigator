@@ -7,7 +7,11 @@ Bilingual (English and Arabic) for first-generation and immigrant students who h
 
 Built for the Chicago Education Advocacy Cooperative (ChiEAC) · Author: Roaa Abu Arra
 
-> **Status:** work in progress (fellowship project, October to December 2026). Numbers in this file are marked with the date they were measured.
+> **Status:** v1.0 (December 2026), the end of the fellowship project (October to December 2026). Numbers in this file are marked with the date they were measured. Release notes: [docs/release_notes_v1.0.md](docs/release_notes_v1.0.md).
+
+## Demo video
+
+**[Watch the demo (about 4 minutes)](PASTE_VIDEO_LINK_HERE)**: a student question in English and Arabic, a cited answer, a hand-off to a real office, the Coverage Report, and the evaluation numbers.
 
 ---
 
