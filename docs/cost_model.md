@@ -11,7 +11,7 @@ What it costs to run FirstGen Navigator AI, per conversation and per month.
 | Embeddings (`multilingual-e5-small`) | $0. Runs on the server's own CPU. |
 | Vector index (Chroma) | $0. A local folder. |
 | Hosting (Streamlit Community Cloud) | $0 on the free plan. |
-| LLM-as-judge (evaluation only) | Small. Not part of student conversations. |
+| LLM-as-judge (evaluation only) | Small: `openai/gpt-oss-20b` used 21 requests and 28,400 tokens on the measured day (about 1,350 tokens, well under a cent for all 21). Not part of student conversations. |
 
 ## Price used
 

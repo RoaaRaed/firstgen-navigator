@@ -173,8 +173,8 @@ The only variable cost is the Groq API. Embeddings, the search index and hosting
 | `institutions/` | One folder per institution: config, documents, tables, test questions |
 | `evals/` | Evaluation harness, judge and reports |
 | `tests/` | Automated tests |
-| `docs/` | Cost model, white-label guide, Docker, knowledge-base template |
-| `scripts/` | Command-line helpers (new institution, transcripts) |
+| `docs/` | [Maintenance guide](docs/maintenance.md), [sources inventory](docs/sources.md) (with rights note), cost model, white-label guide, Docker, knowledge-base template |
+| `scripts/` | Command-line helpers (new institution, sources inventory, transcripts) |
 | `experiments/` | Early prototypes and setup checks |
 
 ---
