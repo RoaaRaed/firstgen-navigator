@@ -11,7 +11,7 @@ Built for the Chicago Education Advocacy Cooperative (ChiEAC) · Author: Roaa Ab
 
 ## Demo video
 
-**[Watch the demo (about 4 minutes)](PASTE_VIDEO_LINK_HERE)**: a student question in English and Arabic, a cited answer, a hand-off to a real office, the Coverage Report, and the evaluation numbers.
+**[Watch the demo (about 4 minutes)](https://youtu.be/TZQC9imjScU)**: a student question in English and Arabic, a cited answer, a hand-off to a real office, the Coverage Report, and the evaluation numbers.
 
 ---
 
@@ -152,7 +152,7 @@ The only variable cost is the Groq API. Embeddings, the search index and hosting
 
 ## Known limitations
 
-- **Free-tier ceiling:** about 15 to 20 questions a day on the free Groq plan; a real pilot needs a paid plan.
+- **Free-tier ceiling:** about 24 questions a day on the free Groq plan; a real pilot needs a paid plan.
 - **Groundedness meets the target on average (91%), but 13 of 48 answers still add a detail the documents do not state.** The judge is another small model and can be wrong too.
 - **Arabic is weaker than English** at naming an office for sensitive questions; the code-side safety net is there for this reason.
 - **Admin uploads are temporary on Streamlit Cloud:** the disk is erased on restart. Add the file to the repository to keep it.
